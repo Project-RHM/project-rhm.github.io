@@ -954,10 +954,28 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric (plain answers)</td>
 </tr>
+<tr>
+<td><code>polynomial_roots.rhm</code></td>
+<td>1 the remainder on division by <code>x - a</code>, the sum or the product of the roots of a quadratic; 2 the quotient of a cubic by <code>x - a</code>, the sum, the sum of the products in pairs or the product of the roots of a cubic, the third root of a cubic from the other two; 3 the sum of the squares or of the reciprocals of the roots of a cubic, the coefficient that makes <code>x - a</code> a factor, the cubic with three given roots and a given leading coefficient</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>solid_geometry.rhm</code></td>
+<td>1 the volume, the surface or the diagonal of a box, the volume, the curved surface or the whole surface of a cylinder; 2 the volume, the curved surface or the whole surface of a cone, the volume or the surface of a sphere, the volume or the surface of a pyramid on a square base; 3 the volume or the surface of a similar solid, the volume of a frustum of a cone, a cylinder with half a sphere on it, the height of the cylinder a sphere is recast into</td>
+<td>2</td>
+<td>Numeric (multiples of pi are plain answers)</td>
+</tr>
+<tr>
+<td><code>sequence_limits.rhm</code></td>
+<td>1 the limit of <code>a_{n+1} = r a_n + b</code>, of a quotient of sums of two powers; 2 of <code>a_{n+1} = sqrt(k + c a_n)</code>, of <code>a_{n+1} = (a_n + k / a_n) / 2</code>, of <code>a_{n+1} = p + q / a_n</code>; 3 of <code>a_{n+2} = w a_{n+1} + (1 - w) a_n</code>, of the ratio <code>a_{n+1} / a_n</code> for <code>a_{n+2} = p a_{n+1} + q a_n</code>, of a quotient of powers with shifted exponents</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Thirty-nine grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Forty-two grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -1574,6 +1592,91 @@ answer.</p>
 <td></td>
 <td><code>perimeter_for_semiperimeter</code></td>
 <td>uses the whole perimeter where half the perimeter belongs</td>
+</tr>
+<tr>
+<td><code>polynomial_roots.rhm</code></td>
+<td><code>sign_of_root</code></td>
+<td>puts <code>-a</code> into the polynomial for the division by <code>x - a</code>, or divides by <code>x + a</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>coefficient_sign_kept</code></td>
+<td>gives the coefficient its own sign, where the sum of the roots has the opposite sign</td>
+</tr>
+<tr>
+<td></td>
+<td><code>square_of_sum</code></td>
+<td>takes the square of the sum of the roots for the sum of their squares</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factor_sign</code></td>
+<td>writes the factor <code>x + r</code> for the root <code>r</code></td>
+</tr>
+<tr>
+<td><code>solid_geometry.rhm</code></td>
+<td><code>faces_once</code></td>
+<td>counts each of the three kinds of face of a box once</td>
+</tr>
+<tr>
+<td></td>
+<td><code>diameter_for_radius</code></td>
+<td>uses the diameter where the radius belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>third_forgotten</code></td>
+<td>leaves out the <code>1/3</code> in the volume of a cone or a pyramid</td>
+</tr>
+<tr>
+<td></td>
+<td><code>height_for_slant</code></td>
+<td>uses the height where the slant height belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>scale_not_raised</code></td>
+<td>multiplies by the ratio of the lengths itself, where its square or cube belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mean_radius</code></td>
+<td>takes a frustum for a cylinder whose radius is the mean of the two radii</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_sphere</code></td>
+<td>adds the volume of a whole sphere, where half a sphere is there</td>
+</tr>
+<tr>
+<td><code>sequence_limits.rhm</code></td>
+<td><code>one_plus_ratio</code></td>
+<td>solves <code>L = r L + b</code> as <code>b / (1 + r)</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>smaller_base</code></td>
+<td>takes the powers of the smaller base to decide a quotient of powers</td>
+</tr>
+<tr>
+<td></td>
+<td><code>inner_term_dropped</code></td>
+<td>leaves the term before out of a square root</td>
+</tr>
+<tr>
+<td></td>
+<td><code>negative_root</code></td>
+<td>gives the other root of the equation for the limit</td>
+</tr>
+<tr>
+<td></td>
+<td><code>plain_average</code></td>
+<td>takes the mean of the first two terms for the limit of a weighted mean</td>
+</tr>
+<tr>
+<td></td>
+<td><code>coefficient_taken</code></td>
+<td>takes a coefficient of the recurrence for the limit of the ratio of its terms</td>
 </tr>
 </tbody>
 </table>
