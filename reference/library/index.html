@@ -972,10 +972,46 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric</td>
 </tr>
+<tr>
+<td><code>circles.rhm</code></td>
+<td>1 the length of an arc or the area of a sector, the area of a circle from its circumference or the other way; 2 a chord from its distance from the centre or the other way, a tangent from a point outside, the angle at the circumference or at the centre, the opposite angle of a quadrilateral in a circle; 3 two chords that cross, a tangent and a secant from one point, the area of a segment, the area between two circles with one centre</td>
+<td>2</td>
+<td>Numeric (multiples of pi and the segment are plain answers)</td>
+</tr>
+<tr>
+<td><code>surds.rhm</code></td>
+<td>1 a square taken out of a root, a sum of two roots; 2 a product of two expressions <code>a + b sqrt(c)</code>, the square of one, a root cleared from a denominator of one term; 3 a denominator <code>a + b sqrt(c)</code> cleared, the square root of <code>s + 2 sqrt(t)</code>, an equation <code>sqrt(a x + b) = x + c</code></td>
+<td>2</td>
+<td>Numeric (point answers)</td>
+</tr>
+<tr>
+<td><code>quadratic_forms.rhm</code></td>
+<td>1 the determinant of the matrix of a form, the value <code>x^T A x</code>; 2 the largest or smallest value on the unit circle, the number of positive eigenvalues, the largest whole cross coefficient for which a form is positive definite; 3 the coefficient left when the square is completed, the largest or smallest value on a circle <code>x^2 + y^2 = N</code>, the area of an ellipse</td>
+<td>2</td>
+<td>Numeric (the area is a plain answer)</td>
+</tr>
+<tr>
+<td><code>algorithm_analysis.rhm</code></td>
+<td>1 two nested loops, the mean number of comparisons of linear search, a loop with a step; 2 a loop that halves, the worst case of binary search, the value of <code>T(n) = a T(n/2) + f(n)</code> at 8 or 16; 3 the exponent of the master theorem, three nested loops, an outer loop that doubles</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>coding_theory.rhm</code></td>
+<td>1 the Hamming distance between two words, a parity bit, the errors a code detects or corrects; 2 the minimum distance of three codewords, the check digit of an ISBN-10, the number of words within distance 1 or 2 of a word; 3 the sphere-packing bound, the wrong bit of a word of the Hamming code of length 7, the minimum distance of a linear code with two generators</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>game_theory.rhm</code></td>
+<td>1 what the row or the column player can be sure of with one row or column, the value of a game with a saddle point; 2 the row player's or the column player's mixed strategy or the value of a 2 by 2 game, the expected payoff of two mixed strategies; 3 the value of a 3 by 3 game after dominance, the value or the row player's strategy of a game with two rows and three columns</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Forty-two grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Forty-eight grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -1677,6 +1713,236 @@ answer.</p>
 <td></td>
 <td><code>coefficient_taken</code></td>
 <td>takes a coefficient of the recurrence for the limit of the ratio of its terms</td>
+</tr>
+<tr>
+<td><code>circles.rhm</code></td>
+<td><code>diameter_for_radius</code></td>
+<td>uses the diameter where the radius belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_chord</code></td>
+<td>gives half the chord where the whole chord is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>pythagoras_added</code></td>
+<td>adds the squares of the distance and the radius for a tangent</td>
+</tr>
+<tr>
+<td></td>
+<td><code>angle_not_halved</code></td>
+<td>takes the angle at the circumference to be the angle at the centre</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sums_equal</code></td>
+<td>takes the sums of the parts of two crossing chords to be equal, where their products are</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_forgotten</code></td>
+<td>gives the product of the two distances along a secant, without its square root</td>
+</tr>
+<tr>
+<td></td>
+<td><code>triangle_not_removed</code></td>
+<td>gives the area of the sector for that of the segment</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_chord_squared</code></td>
+<td>squares the whole chord, where half of it belongs</td>
+</tr>
+<tr>
+<td><code>surds.rhm</code></td>
+<td><code>square_left_inside</code></td>
+<td>takes only part of a square out of a root</td>
+</tr>
+<tr>
+<td></td>
+<td><code>coefficients_only</code></td>
+<td>adds the numbers in front of roots that have not been simplified</td>
+</tr>
+<tr>
+<td></td>
+<td><code>term_by_term</code></td>
+<td>multiplies whole part by whole part and root part by root part</td>
+</tr>
+<tr>
+<td></td>
+<td><code>power_term_by_term</code></td>
+<td>squares the two terms one by one</td>
+</tr>
+<tr>
+<td></td>
+<td><code>conjugate_sign_lost</code></td>
+<td>multiplies by the denominator itself, where its conjugate belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>extraneous_root</code></td>
+<td>gives the root of the squared equation that does not fit the equation</td>
+</tr>
+<tr>
+<td><code>quadratic_forms.rhm</code></td>
+<td><code>cross_not_halved</code></td>
+<td>puts the whole coefficient of <code>x y</code> into the matrix</td>
+</tr>
+<tr>
+<td></td>
+<td><code>off_diagonal_once</code></td>
+<td>counts the cross term once</td>
+</tr>
+<tr>
+<td></td>
+<td><code>diagonal_taken</code></td>
+<td>reads the largest or smallest value off the diagonal</td>
+</tr>
+<tr>
+<td></td>
+<td><code>diagonal_signs_counted</code></td>
+<td>counts the positive entries on the diagonal for the positive eigenvalues</td>
+</tr>
+<tr>
+<td></td>
+<td><code>bound_included</code></td>
+<td>admits the value at which the determinant is 0</td>
+</tr>
+<tr>
+<td></td>
+<td><code>square_not_divided</code></td>
+<td>takes the square of the cross term away without dividing it</td>
+</tr>
+<tr>
+<td></td>
+<td><code>radius_ignored</code></td>
+<td>gives the value on the unit circle, without the square of the radius</td>
+</tr>
+<tr>
+<td></td>
+<td><code>determinant_not_rooted</code></td>
+<td>divides by the determinant itself, where its square root belongs</td>
+</tr>
+<tr>
+<td><code>algorithm_analysis.rhm</code></td>
+<td><code>lengths_added</code></td>
+<td>adds the lengths of two nested loops</td>
+</tr>
+<tr>
+<td></td>
+<td><code>square_taken</code></td>
+<td>takes the inner loop to run <code>n</code> times on every pass</td>
+</tr>
+<tr>
+<td></td>
+<td><code>diagonal_counted</code></td>
+<td>counts the pairs with <code>i = j</code> among the pairs <code>i &lt; j</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_of_n</code></td>
+<td>takes <code>n / 2</code> for the mean number of comparisons</td>
+</tr>
+<tr>
+<td></td>
+<td><code>fencepost</code></td>
+<td>divides the distance by the step and forgets the first value</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rounded_up</code></td>
+<td>rounds the logarithm up, where it is rounded down</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_fewer</code></td>
+<td>leaves out the last comparison of binary search</td>
+</tr>
+<tr>
+<td></td>
+<td><code>branching_dropped</code></td>
+<td>leaves out the number of smaller problems in a recurrence</td>
+</tr>
+<tr>
+<td></td>
+<td><code>other_exponent</code></td>
+<td>takes the smaller of the two exponents in the master theorem</td>
+</tr>
+<tr>
+<td></td>
+<td><code>cube_taken</code></td>
+<td>takes all three loops to run <code>n</code> times</td>
+</tr>
+<tr>
+<td></td>
+<td><code>every_pass_full</code></td>
+<td>takes every pass of the inner loop to be as long as the longest</td>
+</tr>
+<tr>
+<td><code>coding_theory.rhm</code></td>
+<td><code>agreements_counted</code></td>
+<td>counts the places where two words agree</td>
+</tr>
+<tr>
+<td></td>
+<td><code>odd_parity</code></td>
+<td>makes the number of 1s odd</td>
+</tr>
+<tr>
+<td></td>
+<td><code>detect_correct_swapped</code></td>
+<td>exchanges the numbers of errors detected and corrected</td>
+</tr>
+<tr>
+<td></td>
+<td><code>first_pair_only</code></td>
+<td>gives the distance between the first two codewords only</td>
+</tr>
+<tr>
+<td></td>
+<td><code>weights_ignored</code></td>
+<td>makes the plain sum of the digits of an ISBN divisible by 11</td>
+</tr>
+<tr>
+<td></td>
+<td><code>centre_left_out</code></td>
+<td>leaves the word itself out of the words near it</td>
+</tr>
+<tr>
+<td></td>
+<td><code>counted_from_right</code></td>
+<td>counts the position from the right-hand end</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sum_left_out</code></td>
+<td>leaves the sum of the two generators out of a linear code</td>
+</tr>
+<tr>
+<td><code>game_theory.rhm</code></td>
+<td><code>players_swapped</code></td>
+<td>gives what the other player can be sure of</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rows_for_columns</code></td>
+<td>gives the other player's probability</td>
+</tr>
+<tr>
+<td></td>
+<td><code>average_taken</code></td>
+<td>takes the mean of the four entries for the value</td>
+</tr>
+<tr>
+<td></td>
+<td><code>column_ignored</code></td>
+<td>takes the column player to play both columns equally often</td>
+</tr>
+<tr>
+<td></td>
+<td><code>saddle_assumed</code></td>
+<td>gives the largest of the row minima, as if there were a saddle point</td>
 </tr>
 </tbody>
 </table>
