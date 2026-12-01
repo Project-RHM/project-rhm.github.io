@@ -1008,10 +1008,46 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric</td>
 </tr>
+<tr>
+<td><code>hyperbolic.rhm</code></td>
+<td>1 the value of sinh, cosh or tanh at a logarithm, cosh from sinh or sinh from cosh; 2 an inverse function written as a logarithm, <code>cosh 2x</code> or <code>sinh 2x</code> from <code>sinh x</code>, an equation in <code>cosh x</code> and <code>sinh x</code>; 3 a derivative at a logarithm, an integral from 0 to a logarithm, the length of a catenary</td>
+<td>2</td>
+<td>Numeric (plain answers)</td>
+</tr>
+<tr>
+<td><code>information_theory.rhm</code></td>
+<td>1 the information of two independent events, the length of a fixed-length code; 2 the entropy of a source, the bits of a Huffman code for four symbols, the codewords a prefix code still has room for; 3 the entropy of a choice in two steps, the mean length of a Shannon code, what a Huffman code saves over a fixed-length code</td>
+<td>2</td>
+<td>Numeric (plain answers)</td>
+</tr>
+<tr>
+<td><code>rings_fields.rhm</code></td>
+<td>1 the units or the zero divisors of <code>Z_n</code>, the characteristic of <code>Z_m x Z_n</code>, the sum or the intersection of two ideals of <code>Z</code>; 2 the solutions of <code>x^2 = 1</code> in <code>Z_n</code>, the remainder of a cubic divided by <code>x - r</code> or <code>x + r</code> over <code>Z_p</code>, the nilpotent elements of <code>Z_n</code>; 3 a product or an inverse in a field of <code>p^2</code> elements, a coefficient of <code>(x + a)^n</code> over <code>Z_p</code></td>
+<td>2</td>
+<td>Numeric (point answers)</td>
+</tr>
+<tr>
+<td><code>polygons.rhm</code></td>
+<td>1 the sum of the interior angles, the interior or exterior angle of a regular polygon, the number of diagonals; 2 the number of sides from the interior angle or from the ratio of the interior to the exterior angle, the area of a similar polygon, the crossings of the diagonals; 3 the area of a quadrilateral from its corners, the area of a regular hexagon or octagon, Pick's theorem for the area or for the points inside</td>
+<td>2</td>
+<td>Numeric (the areas of regular polygons are plain answers)</td>
+</tr>
+<tr>
+<td><code>kinematics.rhm</code></td>
+<td>1 the velocity after a time, the distance covered, the mean speed of a journey in two parts; 2 the distance to stop, the velocity or the acceleration from the position, the greatest height or the time of flight of a stone thrown straight up; 3 the distance travelled when the motion turns round, a stone thrown horizontally, a journey in three stages, one car catching another</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>cryptography.rhm</code></td>
+<td>1 a letter put through a Caesar cipher either way, the key of a Caesar cipher, a one-time pad on eight bits; 2 a letter put through an affine cipher either way, the number of keys of an affine cipher, a letter of a Vigenère cipher; 3 the shared key of a Diffie-Hellman exchange, the key of an affine cipher from two letters, a pair of letters of a Hill cipher decrypted</td>
+<td>2</td>
+<td>Numeric (point answers; the bits are an <code>exactly</code> answer)</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Forty-eight grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Fifty-four grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -1943,6 +1979,281 @@ answer.</p>
 <td></td>
 <td><code>saddle_assumed</code></td>
 <td>gives the largest of the row minima, as if there were a saddle point</td>
+</tr>
+<tr>
+<td><code>hyperbolic.rhm</code></td>
+<td><code>half_forgotten</code></td>
+<td>leaves out the half in the definition of sinh or cosh</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_sign</code></td>
+<td>takes the wrong sign for the square root in <code>cosh^2 x - sinh^2 x = 1</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>log_not_halved</code></td>
+<td>leaves out the half in front of the logarithm in the inverse of tanh</td>
+</tr>
+<tr>
+<td></td>
+<td><code>osborn_sign</code></td>
+<td>uses the formula for <code>cos 2x</code> with its sign</td>
+</tr>
+<tr>
+<td></td>
+<td><code>doubled</code></td>
+<td>takes <code>sinh 2x</code> to be <code>2 sinh x</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>small_term_dropped</code></td>
+<td>leaves <code>e^(-x)</code> out of both functions in an equation</td>
+</tr>
+<tr>
+<td></td>
+<td><code>circular_sign</code></td>
+<td>gives the minus sign that the derivative of cos and the integral of sin have</td>
+</tr>
+<tr>
+<td></td>
+<td><code>chain_factor_lost</code></td>
+<td>leaves out the factor of the inner function</td>
+</tr>
+<tr>
+<td></td>
+<td><code>lower_limit_dropped</code></td>
+<td>leaves out the lower limit of an integral, where cosh 0 is 1</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_left_out</code></td>
+<td>leaves the 1 out under the root of a length</td>
+</tr>
+<tr>
+<td><code>information_theory.rhm</code></td>
+<td><code>informations_multiplied</code></td>
+<td>multiplies the informations of independent events</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rounded_down</code></td>
+<td>rounds a logarithm down, where a codeword needs it rounded up</td>
+</tr>
+<tr>
+<td></td>
+<td><code>informations_averaged</code></td>
+<td>averages the informations of the symbols without their probabilities</td>
+</tr>
+<tr>
+<td></td>
+<td><code>always_skewed</code></td>
+<td>builds a Huffman tree by splitting off the most frequent symbol each time</td>
+</tr>
+<tr>
+<td></td>
+<td><code>prefixes_forgotten</code></td>
+<td>forgets the longer words that a shorter codeword rules out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>choice_left_out</code></td>
+<td>leaves the first choice out of the entropy of a choice in two steps</td>
+</tr>
+<tr>
+<td><code>rings_fields.rhm</code></td>
+<td><code>zero_counted</code></td>
+<td>counts 0 among the zero divisors</td>
+</tr>
+<tr>
+<td></td>
+<td><code>orders_multiplied</code></td>
+<td>multiplies two moduli, where their least common multiple belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>gcd_lcm_swapped</code></td>
+<td>exchanges the greatest common divisor and the least common multiple</td>
+</tr>
+<tr>
+<td></td>
+<td><code>degree_bound</code></td>
+<td>gives a quadratic two roots, where the ring is not a field</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_sign_lost</code></td>
+<td>takes the wrong sign for the number a polynomial is divided at</td>
+</tr>
+<tr>
+<td></td>
+<td><code>radical_given</code></td>
+<td>gives the product of the primes for the number of nilpotent elements</td>
+</tr>
+<tr>
+<td></td>
+<td><code>square_dropped</code></td>
+<td>leaves out the term in <code>t^2</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>conjugate_only</code></td>
+<td>gives the conjugate for the inverse</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_reduced</code></td>
+<td>leaves a coefficient unreduced modulo <code>p</code></td>
+</tr>
+<tr>
+<td><code>polygons.rhm</code></td>
+<td><code>two_not_removed</code></td>
+<td>multiplies 180 degrees by the number of sides itself</td>
+</tr>
+<tr>
+<td></td>
+<td><code>angles_exchanged</code></td>
+<td>exchanges the interior and the exterior angle</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_halved</code></td>
+<td>leaves out the half in a count of diagonals or in an area from coordinates</td>
+</tr>
+<tr>
+<td></td>
+<td><code>angle_not_turned</code></td>
+<td>divides 360 degrees by the interior angle</td>
+</tr>
+<tr>
+<td></td>
+<td><code>linear_scale</code></td>
+<td>scales an area by the ratio of the sides</td>
+</tr>
+<tr>
+<td></td>
+<td><code>every_pair_crosses</code></td>
+<td>takes every two diagonals to cross</td>
+</tr>
+<tr>
+<td></td>
+<td><code>two_not_added</code></td>
+<td>leaves out the 2 in the number of sides from a ratio of angles</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_triangle</code></td>
+<td>gives one triangle of a hexagon for the whole</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_not_removed</code></td>
+<td>leaves out the 1 of Pick's theorem</td>
+</tr>
+<tr>
+<td><code>kinematics.rhm</code></td>
+<td><code>deceleration_added</code></td>
+<td>adds <code>a t</code> where the particle slows down</td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_forgotten</code></td>
+<td>leaves out the half of <code>a t^2 / 2</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>speeds_averaged</code></td>
+<td>averages two speeds as they stand</td>
+</tr>
+<tr>
+<td></td>
+<td><code>two_forgotten</code></td>
+<td>leaves out the 2 of <code>v^2 = u^2 + 2 a s</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>differentiated_once</code></td>
+<td>gives the velocity where the acceleration is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>way_up_only</code></td>
+<td>gives the time to the top for the time of flight</td>
+</tr>
+<tr>
+<td></td>
+<td><code>displacement_given</code></td>
+<td>gives the displacement for the distance travelled</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_forgotten</code></td>
+<td>leaves out the square root in the time of a fall</td>
+</tr>
+<tr>
+<td></td>
+<td><code>full_speed_throughout</code></td>
+<td>counts the stages of speeding up and slowing down at full speed</td>
+</tr>
+<tr>
+<td></td>
+<td><code>speeds_equal</code></td>
+<td>takes one car to catch the other when their speeds are equal</td>
+</tr>
+<tr>
+<td><code>cryptography.rhm</code></td>
+<td><code>not_wrapped</code></td>
+<td>leaves a number outside 0 to 25</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_direction</code></td>
+<td>shifts the same way to decrypt as to encrypt</td>
+</tr>
+<tr>
+<td></td>
+<td><code>difference_reversed</code></td>
+<td>takes the plain letter less the cipher letter for the key</td>
+</tr>
+<tr>
+<td></td>
+<td><code>carried</code></td>
+<td>adds two words of bits with carries</td>
+</tr>
+<tr>
+<td></td>
+<td><code>multiplier_not_inverted</code></td>
+<td>multiplies by the multiplier itself, where its inverse belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_after</code></td>
+<td>takes the shift away after multiplying by the inverse</td>
+</tr>
+<tr>
+<td></td>
+<td><code>all_multipliers</code></td>
+<td>counts every number as a multiplier of an affine cipher</td>
+</tr>
+<tr>
+<td></td>
+<td><code>first_key_always</code></td>
+<td>uses the first number of a Vigenère key for every letter</td>
+</tr>
+<tr>
+<td></td>
+<td><code>multiplied_for_power</code></td>
+<td>multiplies where a power belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>difference_not_inverted</code></td>
+<td>multiplies by a difference of letters, where its inverse belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>determinant_not_inverted</code></td>
+<td>leaves the inverse of the determinant out of an inverse matrix</td>
 </tr>
 </tbody>
 </table>
