@@ -1044,10 +1044,46 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric (point answers; the bits are an <code>exactly</code> answer)</td>
 </tr>
+<tr>
+<td><code>functions.rhm</code></td>
+<td>1 the value of one function after another, the inverse of a linear function at a number, the fixed point of a linear function; 2 the inverse of <code>(a x + b) / (x - c)</code> at a number, the least value of a quadratic on an interval, the turning point of a graph stretched and moved, a function given by two rules; 3 the inverse of a composite at a number, the inverse of a quadratic on half its domain, the end of the domain of a composite, the number that <code>f</code> takes to <code>k</code> in two steps</td>
+<td>2</td>
+<td>Numeric (point answers)</td>
+</tr>
+<tr>
+<td><code>forces.rhm</code></td>
+<td>1 the acceleration that two opposite forces give, the tension in a cable that raises or lowers a load, the resultant of two forces at right angles; 2 the force that holds a block on a smooth slope or the reaction of the slope, the acceleration of a box on a rough floor, the acceleration or the tension of a block on a table joined to one that hangs, the place of a load that balances a plank; 3 the acceleration or the tension of two blocks hung over a pulley, the acceleration of a block down a rough slope, the acceleration of a box pulled by a force that points upward, the force on a support of a loaded beam</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>work_energy.rhm</code></td>
+<td>1 the work of a force at an angle, a kinetic energy, the speed a force gives in a time, the power of a crane; 2 the distance to stop under friction, the speed of two trucks that couple, the impulse of a wall on a ball, the height of a bounce, the energy lost on a slide; 3 the energy lost when two trucks couple, the velocity of either ball after a collision without loss, the acceleration of a car from its power, the speed of a block thrown off by a spring</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>machine_numbers.rhm</code></td>
+<td>1 the number eight bits stand for in two's complement, the largest or the smallest number a word keeps, a bitwise AND or OR; 2 the eight bits of a negative number, a sum that does not fit, an arithmetic shift to the right, a field cut out by a shift and a mask; 3 the number a small floating-point word stands for, the gap from a power of 2 to the next floating-point number, four hexadecimal digits in two's complement</td>
+<td>2</td>
+<td>Numeric (the bits are an <code>exactly</code> answer)</td>
+</tr>
+<tr>
+<td><code>partitions.rhm</code></td>
+<td>1 a number as a sum of exactly or at most two or three numbers, the same with the order counted, the number of partitions; 2 students split into two, three or four groups, a Catalan number, partitions into different or into odd numbers; 3 players split into equal teams, the ballot problem, books put into boxes that look the same, partitions with largest part 2 or 3</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>proportion.rhm</code></td>
+<td>1 a price raised or lowered by a percentage, a share of a sum divided in a ratio, a rise or a fall as a percentage; 2 the price before a rise or a fall, two changes one after the other, the days more or fewer workers take, the strength of a mixture; 3 a share from two ratios, the time two pipes take together, the amount to add for a given strength, a selling price from a margin</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Fifty-four grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Sixty grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -2254,6 +2290,371 @@ answer.</p>
 <td></td>
 <td><code>determinant_not_inverted</code></td>
 <td>leaves the inverse of the determinant out of an inverse matrix</td>
+</tr>
+<tr>
+<td><code>functions.rhm</code></td>
+<td><code>order_swapped</code></td>
+<td>applies two functions in the other order</td>
+</tr>
+<tr>
+<td></td>
+<td><code>applied_not_undone</code></td>
+<td>applies the function where its inverse is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>reciprocal_for_inverse</code></td>
+<td>takes the inverse function to be 1 over the function</td>
+</tr>
+<tr>
+<td></td>
+<td><code>zero_for_fixed</code></td>
+<td>solves <code>f(x) = 0</code> where <code>f(x) = x</code> is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ends_only</code></td>
+<td>compares the values at the two ends of an interval only</td>
+</tr>
+<tr>
+<td></td>
+<td><code>vertex_always</code></td>
+<td>gives the value at a turning point that lies outside the interval</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_reversed</code></td>
+<td>moves a graph the wrong way along the x-axis</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_before_stretch</code></td>
+<td>adds the shift before multiplying</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rules_exchanged</code></td>
+<td>uses each of two rules on the wrong side of the break</td>
+</tr>
+<tr>
+<td></td>
+<td><code>inverses_same_order</code></td>
+<td>undoes two functions in the order in which they were applied</td>
+</tr>
+<tr>
+<td></td>
+<td><code>wrong_branch</code></td>
+<td>takes the square root that lies outside the domain</td>
+</tr>
+<tr>
+<td></td>
+<td><code>applied_once</code></td>
+<td>solves <code>f(x) = k</code> where <code>f(f(x)) = k</code> is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>threshold_dropped</code></td>
+<td>asks only that the inner function is not negative</td>
+</tr>
+<tr>
+<td><code>forces.rhm</code></td>
+<td><code>forces_added</code></td>
+<td>adds the sizes of forces as they stand</td>
+</tr>
+<tr>
+<td></td>
+<td><code>weight_forgotten</code></td>
+<td>leaves the weight out of a tension</td>
+</tr>
+<tr>
+<td></td>
+<td><code>acceleration_sign</code></td>
+<td>takes the acceleration with the wrong sign</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sides_exchanged</code></td>
+<td>exchanges the rise and the base of a slope</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_weight</code></td>
+<td>gives the whole weight, as if the slope were not there</td>
+</tr>
+<tr>
+<td></td>
+<td><code>friction_forgotten</code></td>
+<td>leaves the friction out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_mass_moved</code></td>
+<td>divides a force by one of two masses that move</td>
+</tr>
+<tr>
+<td></td>
+<td><code>tension_is_weight</code></td>
+<td>takes a tension to be the weight of the block that falls</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio of two masses over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>reaction_is_weight</code></td>
+<td>takes the reaction of a surface to be the whole weight</td>
+</tr>
+<tr>
+<td></td>
+<td><code>beam_weight_forgotten</code></td>
+<td>leaves out the weight of a beam</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ends_exchanged</code></td>
+<td>takes the distance from the other end of a beam</td>
+</tr>
+<tr>
+<td><code>work_energy.rhm</code></td>
+<td><code>angle_ignored</code></td>
+<td>multiplies a force by a distance as if it pointed along the motion</td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_forgotten</code></td>
+<td>leaves out the half of <code>m v^2 / 2</code></td>
+</tr>
+<tr>
+<td></td>
+<td><code>speed_not_squared</code></td>
+<td>leaves the speed unsquared in a kinetic energy</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mass_forgotten</code></td>
+<td>gives the momentum where the speed is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>time_forgotten</code></td>
+<td>gives the work where the power is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>gravity_forgotten</code></td>
+<td>takes a mass for a weight</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mass_not_added</code></td>
+<td>divides a momentum by the mass that was at rest</td>
+</tr>
+<tr>
+<td></td>
+<td><code>speeds_subtracted</code></td>
+<td>takes the difference of two speeds though the ball has turned round</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_not_squared</code></td>
+<td>leaves the coefficient of restitution unsquared</td>
+</tr>
+<tr>
+<td></td>
+<td><code>final_energy_given</code></td>
+<td>gives the energy at the end where the loss is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>stick_together</code></td>
+<td>lets two balls go on together where they bounce apart</td>
+</tr>
+<tr>
+<td></td>
+<td><code>resistance_forgotten</code></td>
+<td>leaves out the resistance</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_not_taken</code></td>
+<td>gives the square of a speed</td>
+</tr>
+<tr>
+<td><code>machine_numbers.rhm</code></td>
+<td><code>unsigned_read</code></td>
+<td>reads a word as a number without sign</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_magnitude</code></td>
+<td>takes the first bit for the sign and the rest for the size</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_bit_forgotten</code></td>
+<td>leaves the sign bit out of a range</td>
+</tr>
+<tr>
+<td></td>
+<td><code>symmetric_range</code></td>
+<td>takes the range to be the same on both sides of 0</td>
+</tr>
+<tr>
+<td></td>
+<td><code>count_for_largest</code></td>
+<td>gives the number of words for the largest number</td>
+</tr>
+<tr>
+<td></td>
+<td><code>and_or_exchanged</code></td>
+<td>exchanges AND and OR</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ones_complement</code></td>
+<td>inverts the bits and does not add 1</td>
+</tr>
+<tr>
+<td></td>
+<td><code>no_wrap</code></td>
+<td>gives a sum as it stands though it does not fit the word</td>
+</tr>
+<tr>
+<td></td>
+<td><code>saturated</code></td>
+<td>stops a sum at the end of the range</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rounded_towards_zero</code></td>
+<td>rounds a shifted negative number towards 0</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mask_before_shift</code></td>
+<td>applies the mask before the shift</td>
+</tr>
+<tr>
+<td></td>
+<td><code>hidden_bit_forgotten</code></td>
+<td>leaves out the 1 in front of a floating-point fraction</td>
+</tr>
+<tr>
+<td></td>
+<td><code>bias_forgotten</code></td>
+<td>uses the exponent bits without taking the bias away</td>
+</tr>
+<tr>
+<td></td>
+<td><code>gap_everywhere_same</code></td>
+<td>takes the gap between floating-point numbers to be the same everywhere</td>
+</tr>
+<tr>
+<td><code>partitions.rhm</code></td>
+<td><code>order_counted</code></td>
+<td>counts the orders of a sum as different</td>
+</tr>
+<tr>
+<td></td>
+<td><code>exactly_counted</code></td>
+<td>counts only the sums with exactly so many numbers, where fewer are allowed</td>
+</tr>
+<tr>
+<td></td>
+<td><code>order_ignored</code></td>
+<td>leaves the order out where it counts</td>
+</tr>
+<tr>
+<td></td>
+<td><code>groups_named</code></td>
+<td>counts groups as if they had names</td>
+</tr>
+<tr>
+<td></td>
+<td><code>central_binomial</code></td>
+<td>leaves the division by <code>n + 1</code> out of a Catalan number</td>
+</tr>
+<tr>
+<td></td>
+<td><code>all_partitions</code></td>
+<td>counts every partition where a condition is set</td>
+</tr>
+<tr>
+<td></td>
+<td><code>empty_forbidden</code></td>
+<td>counts only the ways in which no box stays empty</td>
+</tr>
+<tr>
+<td></td>
+<td><code>all_orders</code></td>
+<td>counts every order of the votes</td>
+</tr>
+<tr>
+<td></td>
+<td><code>smaller_allowed</code></td>
+<td>allows a largest part smaller than the one asked</td>
+</tr>
+<tr>
+<td><code>proportion.rhm</code></td>
+<td><code>change_only</code></td>
+<td>gives the change where the new price is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>percent_as_amount</code></td>
+<td>adds a percentage as if it were dollars</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sum_not_used</code></td>
+<td>divides by the other number of a ratio, where the sum belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>new_as_base</code></td>
+<td>takes a change as a percentage of the new price</td>
+</tr>
+<tr>
+<td></td>
+<td><code>percent_of_new</code></td>
+<td>takes the percentage off the new price to go back</td>
+</tr>
+<tr>
+<td></td>
+<td><code>percents_added</code></td>
+<td>adds two percentages that follow one another</td>
+</tr>
+<tr>
+<td></td>
+<td><code>direct_proportion</code></td>
+<td>takes more workers to need more days</td>
+</tr>
+<tr>
+<td></td>
+<td><code>strengths_averaged</code></td>
+<td>averages two strengths without their amounts</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratios_joined</code></td>
+<td>joins two ratios as they stand</td>
+</tr>
+<tr>
+<td></td>
+<td><code>times_averaged</code></td>
+<td>averages two times</td>
+</tr>
+<tr>
+<td></td>
+<td><code>differences_inverted</code></td>
+<td>turns a ratio of two differences of strength over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>margin_as_markup</code></td>
+<td>takes a margin on the selling price as a markup on the cost</td>
 </tr>
 </tbody>
 </table>
