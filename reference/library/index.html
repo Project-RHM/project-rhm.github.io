@@ -1080,10 +1080,82 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric</td>
 </tr>
+<tr>
+<td><code>inverse_trig.rhm</code></td>
+<td>1 a principal value of the arcsine, the arccosine or the arctangent, a trigonometric function of an inverse one; 2 an angle brought back into the range of the inverse function, a double angle, the slope of the graph of <code>arctan(kx)</code>, of the arcsine or of the arccosine, the tangent of a sum or a difference of two arctangents; 3 the tangent of half an angle, the sine or the cosine of a sum of two angles, an integral that gives an arctangent, an integral that gives an arcsine</td>
+<td>2</td>
+<td>Numeric (multiples of pi are plain answers)</td>
+</tr>
+<tr>
+<td><code>discrete_distributions.rhm</code></td>
+<td>1 the mean of a Poisson count in a period, its standard deviation, the mean number of marked items in a sample taken without putting back, the mean wait for the k-th success; 2 the probability of exactly k marked items, of exactly k events, of no event in a period, of the k-th success at the n-th trial; 3 the probability of at least two events, the Poisson approximation to a binomial count, at least one marked item, two Poisson counts with a known total, the variance of the number of marked items</td>
+<td>2</td>
+<td>Numeric (answers with <code>e</code> are formulas)</td>
+</tr>
+<tr>
+<td><code>transformations.rhm</code></td>
+<td>1 the image of a point under a translation, a reflection in a line parallel to an axis, a quarter or a half turn about the origin, the area of an enlarged figure; 2 a reflection in a diagonal line, a turn about a point, an enlargement from a centre, two reflections in parallel lines or in lines at right angles; 3 the centre of an enlargement, the centre of a quarter turn, a reflection in a line of slope 2 or 3, the point that a turn and a shift leave in place</td>
+<td>2</td>
+<td>Numeric (point answers)</td>
+</tr>
+<tr>
+<td><code>binary_trees.rhm</code></td>
+<td>1 the nodes or the leaves of a perfect tree, the position of a child or of the parent in a heap, the leaves or the nodes of a tree whose nodes have two children or none, the leaves of a heap; 2 the least height for a number of nodes, the keys on the lowest level of a heap, the key that a walk visits at a given step, the keys that a search in a binary search tree looks at, the place at which a key added to a heap comes to rest; 3 the parent of a key in a binary search tree, the height of the tree, the cost of searching for every key, the place at which the last key comes to rest when the largest is taken from a heap, the fewest nodes or the greatest height of a balanced tree</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>network_flows.rhm</code></td>
+<td>1 the flow in a pipe at a junction, the most that a path carries, the capacity of a cut; 2 the capacity of a cut with an arc that leads back, the greatest flow in a small network, the length of a project, the earliest start of an activity; 3 the greatest flow in a larger network, the gain along a path that goes against an arc, the total float of an activity, its latest start</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>ode_systems.rhm</code></td>
+<td>1 the velocity at a point, the slope of the path at a point, the point reached at time <code>ln 2</code> when the two equations do not touch; 2 the point at which a system is at rest, the constants of a solution from its start, a path through a point, the point at which prey and predators stay constant; 3 the point reached at time <code>ln 2</code> in a linear system, the limit of <code>y / x</code> in the long run, the period of a system that turns, the value of <code>y</code> at time <code>ln 2</code> when the first equation feeds the second</td>
+<td>2</td>
+<td>Numeric (point answers; the period is a plain answer)</td>
+</tr>
+<tr>
+<td><code>sorting.rhm</code></td>
+<td>1 the numbers that insertion sort moves for one number, the place of the pivot after a split, the number at a position after one pass of bubble sort; 2 the exchanges that bubble sort makes, the list when insertion sort has done four numbers, the comparisons of a merge, the positions that binary search looks at; 3 the list after two steps of selection sort, the passes of bubble sort, the comparisons of quicksort, the list after two passes of bubble sort</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>quadratic_residues.rhm</code></td>
+<td>1 the other solution of <code>x^2 = a</code> modulo a prime, the Legendre symbol of a product of powers, the number of squares modulo a prime; 2 the smaller square root, the squares in a list of five numbers, the primes of a list for which -1 or 2 is a square, a symbol by the law of reciprocity, the value of Euler's criterion; 3 the smaller solution of a quadratic congruence, the number of square roots of 1 modulo a composite number, a square root as a power</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>generating_functions.rhm</code></td>
+<td>1 the coefficient of <code>x^n</code> in <code>1 / (1 - a x)</code>, in <code>1 / (1 - x)^k</code>, in <code>x^j / (1 - x)^2</code>, in <code>e^(a x)</code>; 2 in <code>1 / ((1 - a x)(1 - b x))</code>, in <code>(1 + x + ... + x^m)^2</code>, in <code>1 / ((1 - x)(1 - x^c))</code>, in <code>1 / (1 - a x)^2</code>; 3 in <code>1 / ((1 - x)(1 - x^2)(1 - x^5))</code>, in a fraction with a quadratic underneath, in <code>(1 + x + ... + x^m)^3</code></td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>circuits.rhm</code></td>
+<td>1 a voltage, a current or a resistance by Ohm's law, two resistors in series or in parallel, the power of a resistor; 2 a voltage shared by two resistors, a current shared by two, a resistor in series with two in parallel, a battery with an internal resistance, two capacitors, the cost of energy; 3 two batteries that feed one resistor, the power in a load, a balanced bridge, the power in one branch</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>oscillations.rhm</code></td>
+<td>1 an angular speed from turns in a time, the acceleration towards the centre from a speed or an angular speed, the time of one turn; 2 the period of a block on a spring, the time of some swings of a pendulum, the greatest speed or acceleration of a simple harmonic motion, the greatest speed on a flat bend, a period after a change, the energy of a stretched spring; 3 the tension in a string at the lowest or the highest point of a vertical circle, the speed at a displacement, the time from one place to another in a simple harmonic motion</td>
+<td>2</td>
+<td>Numeric (multiples of pi are plain answers)</td>
+</tr>
+<tr>
+<td><code>dynamic_programming.rhm</code></td>
+<td>1 the shortest routes across a grid, the ways to climb a staircase, the routes through a crossing; 2 the routes that keep away from a crossing, the greatest sum of a run, the fewest coins, the best path down a triangle; 3 the longest increasing subsequence, the most valuable load of a bag, the cheapest path across a square of costs</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Sixty grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Seventy-two grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -2655,6 +2727,1151 @@ answer.</p>
 <td></td>
 <td><code>margin_as_markup</code></td>
 <td>takes a margin on the selling price as a markup on the cost</td>
+</tr>
+<tr>
+<td><code>inverse_trig.rhm</code></td>
+<td><code>odd_assumed</code></td>
+<td>takes the arccosine to be odd, like the arcsine</td>
+</tr>
+<tr>
+<td></td>
+<td><code>co_function</code></td>
+<td>reads the angle off the other function, the sine for the cosine or one tangent for the other</td>
+</tr>
+<tr>
+<td></td>
+<td><code>functions_cancelled</code></td>
+<td>cancels the function against an inverse that is not its own, and gives what stands inside</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio of the two sides over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_turn_taken</code></td>
+<td>takes half a turn off the angle, which is right for the tangent alone</td>
+</tr>
+<tr>
+<td></td>
+<td><code>doubled_outside</code></td>
+<td>doubles the value instead of the angle</td>
+</tr>
+<tr>
+<td></td>
+<td><code>chain_factor_forgotten</code></td>
+<td>leaves out the factor that the chain rule gives</td>
+</tr>
+<tr>
+<td></td>
+<td><code>inside_not_squared</code></td>
+<td>squares x alone, not the whole of what stands inside</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_lost</code></td>
+<td>leaves out the minus sign of the derivative of the arccosine</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_forgotten</code></td>
+<td>leaves out the square root</td>
+</tr>
+<tr>
+<td></td>
+<td><code>tangents_added</code></td>
+<td>adds or takes away the two tangents, with nothing underneath</td>
+</tr>
+<tr>
+<td></td>
+<td><code>denominator_sign</code></td>
+<td>takes the wrong sign underneath</td>
+</tr>
+<tr>
+<td></td>
+<td><code>halved_outside</code></td>
+<td>halves the tangent instead of the angle</td>
+</tr>
+<tr>
+<td></td>
+<td><code>values_added</code></td>
+<td>adds the two sines, or the two cosines</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sum_formula_sign</code></td>
+<td>takes the sign that belongs to the formula for a difference</td>
+</tr>
+<tr>
+<td></td>
+<td><code>scale_forgotten</code></td>
+<td>leaves out the factor 1/a in front of the arctangent</td>
+</tr>
+<tr>
+<td></td>
+<td><code>scale_wrongly_used</code></td>
+<td>puts a factor 1/a in front of the arcsine, as for the arctangent</td>
+</tr>
+<tr>
+<td><code>discrete_distributions.rhm</code></td>
+<td><code>unit_not_changed</code></td>
+<td>multiplies the hourly rate by the minutes as they stand</td>
+</tr>
+<tr>
+<td></td>
+<td><code>variance_given</code></td>
+<td>gives the variance, without taking the square root</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rate_root_scaled</code></td>
+<td>takes the square root of the rate alone and multiplies it by the length</td>
+</tr>
+<tr>
+<td></td>
+<td><code>proportion_only</code></td>
+<td>gives the share of marked items, without the number taken</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_marked_counted</code></td>
+<td>counts the items that are not marked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>single_success</code></td>
+<td>gives the mean wait for one success</td>
+</tr>
+<tr>
+<td></td>
+<td><code>failures_only</code></td>
+<td>counts the failures alone, and leaves the successes out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>with_replacement</code></td>
+<td>works as if each item were put back before the next is taken</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_order_only</code></td>
+<td>multiplies the chances along one order, and does not count the orders</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factorial_forgotten</code></td>
+<td>leaves out the factorial underneath</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mean_not_raised</code></td>
+<td>does not raise the mean to the power</td>
+</tr>
+<tr>
+<td></td>
+<td><code>period_not_used</code></td>
+<td>uses the hourly rate as the mean, whatever the period</td>
+</tr>
+<tr>
+<td></td>
+<td><code>complement_taken</code></td>
+<td>gives the chance of at least one event, where that of none is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>any_arrangement</code></td>
+<td>lets the last success fall anywhere among the trials</td>
+</tr>
+<tr>
+<td></td>
+<td><code>zero_only</code></td>
+<td>takes away the chance of no event alone</td>
+</tr>
+<tr>
+<td></td>
+<td><code>two_taken_too</code></td>
+<td>takes away the chance of exactly two as well</td>
+</tr>
+<tr>
+<td></td>
+<td><code>complement_forgotten</code></td>
+<td>gives the chance of none, and does not take it from 1</td>
+</tr>
+<tr>
+<td></td>
+<td><code>chances_added</code></td>
+<td>adds the chance for each item taken</td>
+</tr>
+<tr>
+<td></td>
+<td><code>equal_chances</code></td>
+<td>takes the two sources to be equally likely</td>
+</tr>
+<tr>
+<td></td>
+<td><code>correction_forgotten</code></td>
+<td>leaves out the correction for a finite stock, and gives the variance of a binomial count</td>
+</tr>
+<tr>
+<td><code>transformations.rhm</code></td>
+<td><code>vector_reversed</code></td>
+<td>moves the point against the translation</td>
+</tr>
+<tr>
+<td></td>
+<td><code>axis_assumed</code></td>
+<td>reflects in the axis instead of the line that is given</td>
+</tr>
+<tr>
+<td></td>
+<td><code>other_coordinate</code></td>
+<td>changes the other coordinate</td>
+</tr>
+<tr>
+<td></td>
+<td><code>direction_reversed</code></td>
+<td>turns the other way</td>
+</tr>
+<tr>
+<td></td>
+<td><code>coordinates_only_exchanged</code></td>
+<td>exchanges the two coordinates and changes no sign</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factor_not_squared</code></td>
+<td>multiplies the area by the scale factor, not by its square</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_forgotten</code></td>
+<td>reflects in the diagonal through the origin, as if the line were not moved</td>
+</tr>
+<tr>
+<td></td>
+<td><code>other_diagonal</code></td>
+<td>reflects in the diagonal of the other slope</td>
+</tr>
+<tr>
+<td></td>
+<td><code>centre_forgotten</code></td>
+<td>works from the origin instead of the centre</td>
+</tr>
+<tr>
+<td></td>
+<td><code>centre_not_restored</code></td>
+<td>turns the arrow from the centre to the point, and does not put it back at the centre</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_dropped</code></td>
+<td>takes a negative scale factor to be positive</td>
+</tr>
+<tr>
+<td></td>
+<td><code>order_reversed</code></td>
+<td>takes the two steps in the other order</td>
+</tr>
+<tr>
+<td></td>
+<td><code>single_distance</code></td>
+<td>moves the point by the distance between the two mirrors, not by twice that distance</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_mirror_only</code></td>
+<td>reflects in the first mirror alone</td>
+</tr>
+<tr>
+<td></td>
+<td><code>midpoint_taken</code></td>
+<td>gives the midpoint of the point and its image</td>
+</tr>
+<tr>
+<td></td>
+<td><code>object_image_exchanged</code></td>
+<td>takes the image for the point and the point for the image</td>
+</tr>
+<tr>
+<td></td>
+<td><code>foot_given</code></td>
+<td>stops at the foot of the perpendicular on the line</td>
+</tr>
+<tr>
+<td></td>
+<td><code>straight_across</code></td>
+<td>moves the point straight across, at the same height, to the other side of the line</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_halved</code></td>
+<td>gives half the shift</td>
+</tr>
+<tr>
+<td><code>binary_trees.rhm</code></td>
+<td><code>one_not_taken</code></td>
+<td>leaves out the taking away of 1</td>
+</tr>
+<tr>
+<td></td>
+<td><code>level_miscounted</code></td>
+<td>counts one level too many</td>
+</tr>
+<tr>
+<td></td>
+<td><code>internal_counted</code></td>
+<td>counts the nodes that have children, not the leaves</td>
+</tr>
+<tr>
+<td></td>
+<td><code>zero_based</code></td>
+<td>counts the positions from 0, where the array begins at 1</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rounded_up</code></td>
+<td>rounds the half up</td>
+</tr>
+<tr>
+<td></td>
+<td><code>lowest_level_only</code></td>
+<td>counts the keys on the lowest level alone</td>
+</tr>
+<tr>
+<td></td>
+<td><code>levels_counted</code></td>
+<td>counts the levels, where the edges are asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>level_full</code></td>
+<td>takes the lowest level to be full</td>
+</tr>
+<tr>
+<td></td>
+<td><code>power_for_full_levels</code></td>
+<td>takes the full levels to hold a power of 2, without taking 1 away</td>
+</tr>
+<tr>
+<td></td>
+<td><code>orders_exchanged</code></td>
+<td>walks in another order: postorder for preorder, and preorder for the other two</td>
+</tr>
+<tr>
+<td></td>
+<td><code>level_order</code></td>
+<td>reads the keys level by level</td>
+</tr>
+<tr>
+<td></td>
+<td><code>edges_counted</code></td>
+<td>counts the steps down, and not the key that is found</td>
+</tr>
+<tr>
+<td></td>
+<td><code>list_searched</code></td>
+<td>looks at the keys in the order they were put in, as in a list</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_sifted</code></td>
+<td>leaves the key where it was put, without moving it</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_swap_only</code></td>
+<td>moves the key one step and stops</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sorted_assumed</code></td>
+<td>takes the array of the heap to be sorted</td>
+</tr>
+<tr>
+<td></td>
+<td><code>wrong_neighbour</code></td>
+<td>gives the nearest key on the other side</td>
+</tr>
+<tr>
+<td></td>
+<td><code>previous_key</code></td>
+<td>gives the key that was put in just before</td>
+</tr>
+<tr>
+<td></td>
+<td><code>balanced_assumed</code></td>
+<td>takes the tree to be as low as six keys allow</td>
+</tr>
+<tr>
+<td></td>
+<td><code>smaller_child</code></td>
+<td>exchanges the key with the smaller of the two children</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_forgotten</code></td>
+<td>adds the two smaller trees and forgets the root that joins them</td>
+</tr>
+<tr>
+<td></td>
+<td><code>balance_ignored</code></td>
+<td>gives the answer for a tree that need not be balanced</td>
+</tr>
+<tr>
+<td></td>
+<td><code>least_height_given</code></td>
+<td>gives the height of the lowest tree with that many nodes</td>
+</tr>
+<tr>
+<td><code>network_flows.rhm</code></td>
+<td><code>all_added</code></td>
+<td>adds what flows out to what flows in</td>
+</tr>
+<tr>
+<td></td>
+<td><code>largest_taken</code></td>
+<td>takes the largest capacity on the path</td>
+</tr>
+<tr>
+<td></td>
+<td><code>capacities_added</code></td>
+<td>adds the capacities along the path</td>
+</tr>
+<tr>
+<td></td>
+<td><code>inside_counted</code></td>
+<td>also counts the arcs that stay on the side of the source</td>
+</tr>
+<tr>
+<td></td>
+<td><code>backward_counted</code></td>
+<td>also counts the arc that leads back from the side of the sink</td>
+</tr>
+<tr>
+<td></td>
+<td><code>backward_subtracted</code></td>
+<td>takes away the arc that leads back from the side of the sink</td>
+</tr>
+<tr>
+<td></td>
+<td><code>end_cuts_only</code></td>
+<td>looks only at the arcs that leave the source and at those that enter the sink</td>
+</tr>
+<tr>
+<td></td>
+<td><code>cross_arc_ignored</code></td>
+<td>sends flow along the two outer paths alone, and never along the arc from A to B</td>
+</tr>
+<tr>
+<td></td>
+<td><code>durations_added</code></td>
+<td>adds the days of all the activities</td>
+</tr>
+<tr>
+<td></td>
+<td><code>earlier_taken</code></td>
+<td>lets an activity start when the first of those before it is finished, not the last</td>
+</tr>
+<tr>
+<td></td>
+<td><code>finish_given</code></td>
+<td>gives the earliest finish, not the start</td>
+</tr>
+<tr>
+<td></td>
+<td><code>arcs_shared_twice</code></td>
+<td>sends along each path all that the path alone could carry, though the paths share arcs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>backward_as_forward</code></td>
+<td>treats the arc that the path goes against as one more arc to fill</td>
+</tr>
+<tr>
+<td></td>
+<td><code>capacity_not_reduced</code></td>
+<td>uses the whole capacities, not what the flow leaves of them</td>
+</tr>
+<tr>
+<td></td>
+<td><code>free_float_given</code></td>
+<td>gives the free float: the delay that leaves the next activity at its earliest start</td>
+</tr>
+<tr>
+<td></td>
+<td><code>duration_not_taken</code></td>
+<td>does not take the days of the activity itself off</td>
+</tr>
+<tr>
+<td></td>
+<td><code>next_duration_forgotten</code></td>
+<td>measures to the latest finish of the activity that follows, not to its latest start</td>
+</tr>
+<tr>
+<td></td>
+<td><code>earliest_given</code></td>
+<td>gives the earliest start</td>
+</tr>
+<tr>
+<td></td>
+<td><code>latest_finish_given</code></td>
+<td>gives the latest finish</td>
+</tr>
+<tr>
+<td><code>ode_systems.rhm</code></td>
+<td><code>rows_as_columns</code></td>
+<td>reads the coefficients down the columns instead of along the rows</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>divides the rate of x by the rate of y</td>
+</tr>
+<tr>
+<td></td>
+<td><code>position_slope</code></td>
+<td>gives the slope of the line from the origin to the point</td>
+</tr>
+<tr>
+<td></td>
+<td><code>exponent_as_factor</code></td>
+<td>takes e to the power k ln 2 to be 2 k</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_lost</code></td>
+<td>moves the constants to the other side without changing their signs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>vectors_as_rows</code></td>
+<td>reads the two vectors across, as rows, where they stand as columns</td>
+</tr>
+<tr>
+<td></td>
+<td><code>linear_assumed</code></td>
+<td>takes y to grow in proportion to x along the path</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rate_as_power</code></td>
+<td>uses the rate of y as the power, not the ratio of the two rates</td>
+</tr>
+<tr>
+<td></td>
+<td><code>coordinates_exchanged</code></td>
+<td>exchanges the two coordinates</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratios_inverted</code></td>
+<td>turns both ratios over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>eigenvalues_exchanged</code></td>
+<td>gives each eigenvector the growth of the other eigenvalue</td>
+</tr>
+<tr>
+<td></td>
+<td><code>start_scaled</code></td>
+<td>multiplies the whole starting point by the growth of the larger eigenvalue</td>
+</tr>
+<tr>
+<td></td>
+<td><code>smaller_eigenvalue</code></td>
+<td>follows the eigenvector of the smaller eigenvalue</td>
+</tr>
+<tr>
+<td></td>
+<td><code>start_ratio</code></td>
+<td>gives the ratio at the start</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_not_taken</code></td>
+<td>divides by the determinant, without taking its square root</td>
+</tr>
+<tr>
+<td></td>
+<td><code>frequency_given</code></td>
+<td>gives the angular frequency, not the period</td>
+</tr>
+<tr>
+<td></td>
+<td><code>coupling_ignored</code></td>
+<td>solves the second equation as if x were not in it</td>
+</tr>
+<tr>
+<td><code>sorting.rhm</code></td>
+<td><code>smaller_counted</code></td>
+<td>counts the numbers in front that are smaller, which stay where they are</td>
+</tr>
+<tr>
+<td></td>
+<td><code>all_moved</code></td>
+<td>moves every number in front</td>
+</tr>
+<tr>
+<td></td>
+<td><code>larger_counted</code></td>
+<td>counts the larger numbers, not the smaller ones</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_not_added</code></td>
+<td>counts the smaller numbers and does not add 1 for the place itself</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_carried</code></td>
+<td>compares each pair as it stood in the list, without carrying the larger number along</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_sort</code></td>
+<td>sorts the whole list</td>
+</tr>
+<tr>
+<td></td>
+<td><code>neighbours_only</code></td>
+<td>counts only the neighbours that are out of order at the start</td>
+</tr>
+<tr>
+<td></td>
+<td><code>out_of_place_counted</code></td>
+<td>counts the numbers that are not in their final place</td>
+</tr>
+<tr>
+<td></td>
+<td><code>untouched</code></td>
+<td>leaves the list as it was</td>
+</tr>
+<tr>
+<td></td>
+<td><code>all_pairs</code></td>
+<td>compares every number of one list with every number of the other</td>
+</tr>
+<tr>
+<td></td>
+<td><code>lengths_added</code></td>
+<td>counts one comparison for every number</td>
+</tr>
+<tr>
+<td></td>
+<td><code>most_assumed</code></td>
+<td>gives the most comparisons that two such lists can need</td>
+</tr>
+<tr>
+<td></td>
+<td><code>worst_case_given</code></td>
+<td>gives the most positions that a list of this length can need</td>
+</tr>
+<tr>
+<td></td>
+<td><code>linear_search</code></td>
+<td>looks at the positions one after another from the left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_step_only</code></td>
+<td>stops after the first step</td>
+</tr>
+<tr>
+<td></td>
+<td><code>last_pass_forgotten</code></td>
+<td>leaves out the last pass, which makes no exchange</td>
+</tr>
+<tr>
+<td></td>
+<td><code>all_passes</code></td>
+<td>makes one pass for every number but one, whatever the list</td>
+</tr>
+<tr>
+<td></td>
+<td><code>always_worst</code></td>
+<td>compares every pair of numbers, as for a sorted list</td>
+</tr>
+<tr>
+<td></td>
+<td><code>first_split_only</code></td>
+<td>counts the comparisons of the first split alone</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_pass_only</code></td>
+<td>makes one pass only</td>
+</tr>
+<tr>
+<td><code>quadratic_residues.rhm</code></td>
+<td><code>inverse_given</code></td>
+<td>gives the inverse of the root, not its negative</td>
+</tr>
+<tr>
+<td></td>
+<td><code>exponents_ignored</code></td>
+<td>multiplies the two symbols once each, whatever the powers</td>
+</tr>
+<tr>
+<td></td>
+<td><code>symbols_added</code></td>
+<td>adds the symbols where they are to be multiplied</td>
+</tr>
+<tr>
+<td></td>
+<td><code>zero_counted</code></td>
+<td>counts 0 among the squares</td>
+</tr>
+<tr>
+<td></td>
+<td><code>larger_given</code></td>
+<td>gives the larger of the two solutions</td>
+</tr>
+<tr>
+<td></td>
+<td><code>perfect_squares_only</code></td>
+<td>counts only the perfect squares of whole numbers</td>
+</tr>
+<tr>
+<td></td>
+<td><code>nonsquares_counted</code></td>
+<td>counts the numbers that are not squares</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rule_inverted</code></td>
+<td>turns the rule round, and counts the other primes</td>
+</tr>
+<tr>
+<td></td>
+<td><code>other_rule</code></td>
+<td>uses the rule that belongs to the other number</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_forgotten</code></td>
+<td>takes the two symbols to be equal, though both primes leave 3 on division by 4</td>
+</tr>
+<tr>
+<td></td>
+<td><code>always_flipped</code></td>
+<td>changes the sign, though one of the primes leaves 1 on division by 4</td>
+</tr>
+<tr>
+<td></td>
+<td><code>fermat_assumed</code></td>
+<td>gives 1, as Fermat's theorem does for the power p - 1</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_of_b</code></td>
+<td>takes the sum of the solutions to be the middle coefficient, without the minus sign</td>
+</tr>
+<tr>
+<td></td>
+<td><code>two_always</code></td>
+<td>says two, as for a prime</td>
+</tr>
+<tr>
+<td></td>
+<td><code>repeats_counted</code></td>
+<td>counts a prime once for each time it divides the number</td>
+</tr>
+<tr>
+<td></td>
+<td><code>two_as_prime</code></td>
+<td>counts 2 as one more prime, like the odd ones</td>
+</tr>
+<tr>
+<td></td>
+<td><code>exponent_doubled</code></td>
+<td>uses the power (p + 1) / 2, which gives the number back</td>
+</tr>
+<tr>
+<td></td>
+<td><code>other_root_given</code></td>
+<td>gives the other square root</td>
+</tr>
+<tr>
+<td><code>generating_functions.rhm</code></td>
+<td><code>sign_dropped</code></td>
+<td>drops the minus sign of the number that x is multiplied by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>power_as_product</code></td>
+<td>multiplies the number by n, where its n-th power is meant</td>
+</tr>
+<tr>
+<td></td>
+<td><code>wrong_lower_index</code></td>
+<td>chooses k of the n + k - 1, where k - 1 are to be chosen</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_not_taken</code></td>
+<td>chooses from n + k, without taking 1 off</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_ignored</code></td>
+<td>ignores the power of x on top</td>
+</tr>
+<tr>
+<td></td>
+<td><code>shift_added</code></td>
+<td>adds the power of x on top to n, where it is to be taken off</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factorial_forgotten</code></td>
+<td>leaves out the factorial underneath</td>
+</tr>
+<tr>
+<td></td>
+<td><code>power_forgotten</code></td>
+<td>does not raise the number to the power</td>
+</tr>
+<tr>
+<td></td>
+<td><code>coefficients_multiplied</code></td>
+<td>multiplies the coefficients of the two series</td>
+</tr>
+<tr>
+<td></td>
+<td><code>coefficients_added</code></td>
+<td>adds the coefficients of the two series</td>
+</tr>
+<tr>
+<td></td>
+<td><code>unbounded</code></td>
+<td>takes each factor to go on for ever, as 1 / (1 - x) does</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_correction_only</code></td>
+<td>takes off the ways with one factor too large, and does not put back those with two</td>
+</tr>
+<tr>
+<td></td>
+<td><code>none_forgotten</code></td>
+<td>forgets the way that uses none of the larger coins</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factor_forgotten</code></td>
+<td>leaves out the factor n + 1</td>
+</tr>
+<tr>
+<td></td>
+<td><code>index_not_raised</code></td>
+<td>multiplies by n, where n + 1 is meant</td>
+</tr>
+<tr>
+<td></td>
+<td><code>largest_factor_forgotten</code></td>
+<td>leaves out the last factor underneath</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ones_forgotten</code></td>
+<td>counts one way too few for every number of the largest coin</td>
+</tr>
+<tr>
+<td></td>
+<td><code>numerator_ignored</code></td>
+<td>ignores the term with x on top</td>
+</tr>
+<tr>
+<td></td>
+<td><code>signs_kept</code></td>
+<td>uses the numbers of the denominator with the signs they have there</td>
+</tr>
+<tr>
+<td><code>circuits.rhm</code></td>
+<td><code>divided_for_multiplied</code></td>
+<td>divides one quantity by the other, where they are to be multiplied</td>
+</tr>
+<tr>
+<td></td>
+<td><code>multiplied_for_divided</code></td>
+<td>multiplies the two quantities, where one is to be divided by the other</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rules_exchanged</code></td>
+<td>uses the rule for resistors in series on resistors in parallel, or the other way round</td>
+</tr>
+<tr>
+<td></td>
+<td><code>reciprocal_left</code></td>
+<td>adds the reciprocals and does not turn the sum over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>square_forgotten</code></td>
+<td>leaves out the square</td>
+</tr>
+<tr>
+<td></td>
+<td><code>other_resistor</code></td>
+<td>gives the share of the other resistor</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sum_not_used</code></td>
+<td>divides by the other resistance alone, where the sum of the two belongs</td>
+</tr>
+<tr>
+<td></td>
+<td><code>own_resistance_used</code></td>
+<td>shares the current in proportion to each resistor's own resistance</td>
+</tr>
+<tr>
+<td></td>
+<td><code>equal_split</code></td>
+<td>shares the current equally</td>
+</tr>
+<tr>
+<td></td>
+<td><code>all_series</code></td>
+<td>adds all the resistances, as if every resistor were in series</td>
+</tr>
+<tr>
+<td></td>
+<td><code>internal_ignored</code></td>
+<td>leaves out the internal resistance of the battery</td>
+</tr>
+<tr>
+<td></td>
+<td><code>drop_given</code></td>
+<td>gives the voltage that is lost inside the battery</td>
+</tr>
+<tr>
+<td></td>
+<td><code>resistor_rule</code></td>
+<td>uses the rule that holds for resistors, which is the other way round for capacitors</td>
+</tr>
+<tr>
+<td></td>
+<td><code>watts_not_changed</code></td>
+<td>does not change watts into kilowatts</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_loop</code></td>
+<td>treats the circuit as one loop with both batteries and all three resistors in series</td>
+</tr>
+<tr>
+<td></td>
+<td><code>branches_separate</code></td>
+<td>lets each battery drive a current through its own resistor and the shared one, as if the other branch were not there</td>
+</tr>
+<tr>
+<td></td>
+<td><code>total_power</code></td>
+<td>gives the power of the whole circuit, the internal resistance included</td>
+</tr>
+<tr>
+<td></td>
+<td><code>opposite_product</code></td>
+<td>equates the products of neighbouring resistors</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_current_used</code></td>
+<td>lets the whole current of the battery flow through the one branch</td>
+</tr>
+<tr>
+<td></td>
+<td><code>battery_voltage_used</code></td>
+<td>puts the whole voltage of the battery across the one branch</td>
+</tr>
+<tr>
+<td><code>oscillations.rhm</code></td>
+<td><code>two_pi_forgotten</code></td>
+<td>leaves out the factor 2 pi</td>
+</tr>
+<tr>
+<td></td>
+<td><code>period_given</code></td>
+<td>gives the time of one turn</td>
+</tr>
+<tr>
+<td></td>
+<td><code>square_forgotten</code></td>
+<td>leaves out the square</td>
+</tr>
+<tr>
+<td></td>
+<td><code>multiplied_for_divided</code></td>
+<td>multiplies by the radius, where it is to be divided by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>divided_for_multiplied</code></td>
+<td>divides by the radius, where it is to be multiplied by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_forgotten</code></td>
+<td>leaves out the square root</td>
+</tr>
+<tr>
+<td></td>
+<td><code>square_added</code></td>
+<td>squares the angular frequency, which gives the greatest acceleration</td>
+</tr>
+<tr>
+<td></td>
+<td><code>root_not_taken</code></td>
+<td>gives the square of the speed</td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_forgotten</code></td>
+<td>leaves out the half</td>
+</tr>
+<tr>
+<td></td>
+<td><code>centimetres_kept</code></td>
+<td>leaves the stretch in centimetres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>weight_sign</code></td>
+<td>takes the weight with the wrong sign</td>
+</tr>
+<tr>
+<td></td>
+<td><code>weight_forgotten</code></td>
+<td>leaves the weight out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>displacement_ignored</code></td>
+<td>gives the greatest speed, whatever the displacement</td>
+</tr>
+<tr>
+<td></td>
+<td><code>difference_not_squared</code></td>
+<td>takes the displacement from the amplitude before squaring</td>
+</tr>
+<tr>
+<td></td>
+<td><code>uniform_motion</code></td>
+<td>takes the point to move at a steady speed between the two ends</td>
+</tr>
+<tr>
+<td><code>dynamic_programming.rhm</code></td>
+<td><code>blocks_multiplied</code></td>
+<td>multiplies the two numbers of blocks</td>
+</tr>
+<tr>
+<td></td>
+<td><code>crossings_counted</code></td>
+<td>counts the crossings on each side, where the blocks are to be counted</td>
+</tr>
+<tr>
+<td></td>
+<td><code>order_ignored</code></td>
+<td>counts the steps that are used and ignores their order</td>
+</tr>
+<tr>
+<td></td>
+<td><code>largest_step_forgotten</code></td>
+<td>leaves out the largest step</td>
+</tr>
+<tr>
+<td></td>
+<td><code>first_leg_only</code></td>
+<td>counts the routes as far as the crossing only</td>
+</tr>
+<tr>
+<td></td>
+<td><code>legs_added</code></td>
+<td>adds the routes of the two legs, where they are to be multiplied</td>
+</tr>
+<tr>
+<td></td>
+<td><code>block_ignored</code></td>
+<td>counts every route, the crossing closed or not</td>
+</tr>
+<tr>
+<td></td>
+<td><code>through_given</code></td>
+<td>gives the routes that pass the crossing</td>
+</tr>
+<tr>
+<td></td>
+<td><code>positives_added</code></td>
+<td>adds every positive number, neighbours or not</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_sum</code></td>
+<td>adds the whole list</td>
+</tr>
+<tr>
+<td></td>
+<td><code>largest_single</code></td>
+<td>gives the largest number alone</td>
+</tr>
+<tr>
+<td></td>
+<td><code>greedy_coins</code></td>
+<td>takes the largest coin as often as it goes, and then the next</td>
+</tr>
+<tr>
+<td></td>
+<td><code>largest_avoided</code></td>
+<td>never uses the largest coin</td>
+</tr>
+<tr>
+<td></td>
+<td><code>greedy_path</code></td>
+<td>steps to the better of the two neighbours each time, without looking further</td>
+</tr>
+<tr>
+<td></td>
+<td><code>row_maxima</code></td>
+<td>takes the largest number of every row, whether they hang together or not</td>
+</tr>
+<tr>
+<td></td>
+<td><code>run_only</code></td>
+<td>asks for the numbers to be neighbours in the list</td>
+</tr>
+<tr>
+<td></td>
+<td><code>greedy_from_first</code></td>
+<td>starts with the first number and takes every later number that is larger than the last one taken</td>
+</tr>
+<tr>
+<td></td>
+<td><code>greedy_by_value</code></td>
+<td>takes the most valuable item that still fits, again and again</td>
+</tr>
+<tr>
+<td></td>
+<td><code>bag_filled</code></td>
+<td>fills the bag as full as it can, whatever the values</td>
+</tr>
+<tr>
+<td></td>
+<td><code>start_not_counted</code></td>
+<td>leaves out the cost of the square where the path starts</td>
 </tr>
 </tbody>
 </table>
