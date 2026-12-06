@@ -1152,10 +1152,28 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric</td>
 </tr>
+<tr>
+<td><code>stacks_queues.rhm</code></td>
+<td>1 the number on top of a stack or at the front of a queue after some operations, the value of a postfix expression with three numbers; 2 the value of a postfix expression with four numbers, the slot of the front item or of the next item of a queue kept in a ring; 3 an unknown number in a postfix expression, the minutes a customer waits in a queue or the minute a customer leaves</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>hashing.rhm</code></td>
+<td>1 the slot of a key, the load factor, the number of slots that five keys use; 2 the slot in which the last key ends up with linear probing, the slots looked at to place it, the longest chain with chaining; 3 the slots looked at to find each of the five keys once, the slots looked at in a search for a key that is not there</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>lenses.rhm</code></td>
+<td>1 the distance of an image from a lens, a focal length from an object and its image, the power of a lens or its focal length from the power; 2 the height of an image, two thin lenses in contact, the image in a concave mirror; 3 the place of an object for an image of a given size, the nearer of the two places of a lens between an object and a screen, the image made by two lenses one behind the other</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Seventy-two grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Seventy-five grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -3872,6 +3890,211 @@ answer.</p>
 <td></td>
 <td><code>start_not_counted</code></td>
 <td>leaves out the cost of the square where the path starts</td>
+</tr>
+<tr>
+<td><code>stacks_queues.rhm</code></td>
+<td><code>other_container</code></td>
+<td>takes the items out in the order of the other container: the newest first from a queue, or the oldest first from a stack</td>
+</tr>
+<tr>
+<td></td>
+<td><code>last_put</code></td>
+<td>gives the number that was put in last</td>
+</tr>
+<tr>
+<td></td>
+<td><code>operands_reversed</code></td>
+<td>turns each subtraction round, taking the number on top of the stack as the one to take from</td>
+</tr>
+<tr>
+<td></td>
+<td><code>left_to_right</code></td>
+<td>applies the operators one after another to the numbers from the left, whatever their places</td>
+</tr>
+<tr>
+<td></td>
+<td><code>no_wrap</code></td>
+<td>counts on past the last slot, without going round to slot 0</td>
+</tr>
+<tr>
+<td></td>
+<td><code>front_moved_back</code></td>
+<td>moves the front backwards</td>
+</tr>
+<tr>
+<td></td>
+<td><code>removals_subtracted</code></td>
+<td>takes the items that left off the place of the next item</td>
+</tr>
+<tr>
+<td></td>
+<td><code>infix_order</code></td>
+<td>reads the expression as if the operators stood between the numbers, the multiplication first</td>
+</tr>
+<tr>
+<td></td>
+<td><code>idle_time_ignored</code></td>
+<td>takes the clerk to be busy from the first arrival on without a break</td>
+</tr>
+<tr>
+<td></td>
+<td><code>own_service_added</code></td>
+<td>adds the customer's own time of service to the wait</td>
+</tr>
+<tr>
+<td></td>
+<td><code>no_waiting</code></td>
+<td>lets the customer be served on arrival</td>
+</tr>
+<tr>
+<td></td>
+<td><code>services_added</code></td>
+<td>adds up the times of service, as if the clerk were never idle</td>
+</tr>
+<tr>
+<td><code>hashing.rhm</code></td>
+<td><code>quotient_given</code></td>
+<td>gives the quotient of the division, not the remainder</td>
+</tr>
+<tr>
+<td></td>
+<td><code>last_digit</code></td>
+<td>takes the last digit of the key</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>divides the slots by the keys</td>
+</tr>
+<tr>
+<td></td>
+<td><code>empty_share</code></td>
+<td>gives the share of the slots that are empty</td>
+</tr>
+<tr>
+<td></td>
+<td><code>keys_counted</code></td>
+<td>counts the keys, as if each had a slot of its own</td>
+</tr>
+<tr>
+<td></td>
+<td><code>collisions_given</code></td>
+<td>counts the keys that come to a slot which already has one</td>
+</tr>
+<tr>
+<td></td>
+<td><code>no_probing</code></td>
+<td>leaves every key in the slot it belongs to, full or not</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_step_only</code></td>
+<td>looks one slot further and stops there, free or not</td>
+</tr>
+<tr>
+<td></td>
+<td><code>steps_only</code></td>
+<td>counts the steps past the first slot, and not the first slot itself</td>
+</tr>
+<tr>
+<td></td>
+<td><code>empty_not_counted</code></td>
+<td>does not count the empty slot that ends the search</td>
+</tr>
+<tr>
+<td></td>
+<td><code>home_only</code></td>
+<td>looks at the slot where the key belongs and nowhere else</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_table</code></td>
+<td>looks through the whole table</td>
+</tr>
+<tr>
+<td><code>lenses.rhm</code></td>
+<td><code>distances_subtracted</code></td>
+<td>takes the focal length from the distance of the object</td>
+</tr>
+<tr>
+<td></td>
+<td><code>reciprocals_added</code></td>
+<td>adds the reciprocals of the distance of the object and of the focal length, where one is to be taken from the other</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_inverted</code></td>
+<td>adds or subtracts the reciprocals and does not turn the result over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>distances_added</code></td>
+<td>adds the two distances</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mean_taken</code></td>
+<td>takes the mean of the two distances</td>
+</tr>
+<tr>
+<td></td>
+<td><code>centimetres_kept</code></td>
+<td>leaves out the factor 100 between centimetres and metres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>focal_ratio</code></td>
+<td>divides the focal length by the distance of the object, not by the distance of the object beyond the focus</td>
+</tr>
+<tr>
+<td></td>
+<td><code>focal_lengths_added</code></td>
+<td>adds the two focal lengths</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sign_ignored</code></td>
+<td>treats the diverging lens as a converging one</td>
+</tr>
+<tr>
+<td></td>
+<td><code>radius_as_focal</code></td>
+<td>takes the radius of the mirror for its focal length</td>
+</tr>
+<tr>
+<td></td>
+<td><code>image_distance_given</code></td>
+<td>gives the distance of the image</td>
+</tr>
+<tr>
+<td></td>
+<td><code>same_side_assumed</code></td>
+<td>takes the image to be on the same side as the object, as for a magnifying glass</td>
+</tr>
+<tr>
+<td></td>
+<td><code>focal_given</code></td>
+<td>gives the focal length</td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_distance</code></td>
+<td>puts the lens half way between the object and the screen</td>
+</tr>
+<tr>
+<td></td>
+<td><code>separation_ignored</code></td>
+<td>takes the first image at its distance from the first lens, and forgets the distance between the lenses</td>
+</tr>
+<tr>
+<td></td>
+<td><code>lenses_combined</code></td>
+<td>puts the two lenses together as if they touched</td>
 </tr>
 </tbody>
 </table>
