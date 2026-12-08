@@ -1170,10 +1170,34 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric</td>
 </tr>
+<tr>
+<td><code>units.rhm</code></td>
+<td>1 a speed in the other unit, an area in a smaller unit, a volume in a smaller unit; 2 a density in the other unit, a flow in cubic metres an hour, the use of fuel the other way round; 3 the true area of a field on a map, the flow of a tap in litres an hour, an acceleration from a speed in kilometres per hour</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>waves.rhm</code></td>
+<td>1 the speed, the frequency or the wavelength of a wave, a speed from a period, the distance of an echo; 2 a note of a string, the lowest note of a pipe, a note from its beats with a tuning fork, a wavelength in glass, the loudness at another distance; 3 the note heard from a moving siren, the speed of sound from two lengths of a tube, the lowest note from two neighbouring notes</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>gas_laws.rhm</code></td>
+<td>1 a volume or a pressure by Boyle's law, a volume or a pressure at another temperature; 2 the pressure of one gas in a mixture, the temperature at which a volume has grown, a volume when pressure and temperature both change; 3 the pressure in two vessels that are joined, the share of a gas that leaves a warmed flask, the volume of a bubble at the surface</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>heat.rhm</code></td>
+<td>1 a temperature on the other scale, the heat that warms a mass or the temperature it reaches, the heat that melts or boils a mass, a latent heat from a measurement; 2 the temperature of mixed water, the time a heater takes, the heat that melts ice and warms the water, the growth of a warmed rail; 3 the temperature a hot block and water reach, the temperature of a drink after its ice has melted, the share of a kettle's energy that goes into the water</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Seventy-five grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Seventy-nine grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -4095,6 +4119,301 @@ answer.</p>
 <td></td>
 <td><code>lenses_combined</code></td>
 <td>puts the two lenses together as if they touched</td>
+</tr>
+<tr>
+<td><code>units.rhm</code></td>
+<td><code>factor_inverted</code></td>
+<td>multiplies by the factor where it is to be divided by, or the other way round</td>
+</tr>
+<tr>
+<td></td>
+<td><code>hour_as_sixty</code></td>
+<td>takes an hour to have 60 seconds</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factor_not_squared</code></td>
+<td>uses the factor for lengths, without squaring it</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factor_not_cubed</code></td>
+<td>uses the factor for lengths, without cubing it</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mass_only</code></td>
+<td>changes the unit of mass and leaves the unit of volume</td>
+</tr>
+<tr>
+<td></td>
+<td><code>volume_only</code></td>
+<td>changes the unit of volume and leaves the other unit</td>
+</tr>
+<tr>
+<td></td>
+<td><code>time_only</code></td>
+<td>changes the unit of time and leaves the unit of volume</td>
+</tr>
+<tr>
+<td></td>
+<td><code>hundred_forgotten</code></td>
+<td>leaves out the hundred kilometres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_inverted</code></td>
+<td>divides by 100 and does not turn the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>scale_not_squared</code></td>
+<td>multiplies by the scale once, as for a length</td>
+</tr>
+<tr>
+<td></td>
+<td><code>length_factor_only</code></td>
+<td>takes a square metre to have 100 square centimetres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>millilitres_kept</code></td>
+<td>leaves the millilitres as they are</td>
+</tr>
+<tr>
+<td></td>
+<td><code>speed_not_converted</code></td>
+<td>leaves the speed in kilometres per hour</td>
+</tr>
+<tr>
+<td><code>waves.rhm</code></td>
+<td><code>divided_for_multiplied</code></td>
+<td>divides the frequency by the wavelength, where the two are to be multiplied</td>
+</tr>
+<tr>
+<td></td>
+<td><code>multiplied_for_divided</code></td>
+<td>multiplies the two quantities, where one is to be divided by the other</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>return_trip_forgotten</code></td>
+<td>forgets that the sound goes there and back</td>
+</tr>
+<tr>
+<td></td>
+<td><code>two_forgotten</code></td>
+<td>takes the string to hold a whole wave, where it holds half a wave</td>
+</tr>
+<tr>
+<td></td>
+<td><code>fundamental_given</code></td>
+<td>gives the lowest note, whatever harmonic is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>centimetres_kept</code></td>
+<td>leaves the length in centimetres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>other_pipe_rule</code></td>
+<td>uses the rule of the other kind of pipe</td>
+</tr>
+<tr>
+<td></td>
+<td><code>length_as_wavelength</code></td>
+<td>takes the length of the pipe for the wavelength</td>
+</tr>
+<tr>
+<td></td>
+<td><code>wrong_side</code></td>
+<td>goes to the wrong side of the note of the fork</td>
+</tr>
+<tr>
+<td></td>
+<td><code>beats_doubled</code></td>
+<td>takes the number of beats for half the difference of the two notes</td>
+</tr>
+<tr>
+<td></td>
+<td><code>index_multiplied</code></td>
+<td>multiplies by the refractive index, where it is to be divided by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>inverse_linear</code></td>
+<td>lets the loudness change with the distance, not with its square</td>
+</tr>
+<tr>
+<td></td>
+<td><code>grows_with_distance</code></td>
+<td>lets the sound grow louder further away</td>
+</tr>
+<tr>
+<td></td>
+<td><code>direction_reversed</code></td>
+<td>moves the siren the other way</td>
+</tr>
+<tr>
+<td></td>
+<td><code>observer_formula</code></td>
+<td>uses the rule for a listener who moves and a siren that stands still</td>
+</tr>
+<tr>
+<td></td>
+<td><code>difference_as_wavelength</code></td>
+<td>takes the distance between the two lengths for a whole wavelength</td>
+</tr>
+<tr>
+<td></td>
+<td><code>first_length_only</code></td>
+<td>takes the first length for a quarter of a wavelength exactly</td>
+</tr>
+<tr>
+<td></td>
+<td><code>neighbours_rule_confused</code></td>
+<td>uses the rule of the other resonator: half the difference for a string, or the whole difference for a pipe closed at one end</td>
+</tr>
+<tr>
+<td><code>gas_laws.rhm</code></td>
+<td><code>direct_proportion</code></td>
+<td>takes the volume to grow with the pressure, or the pressure with the volume</td>
+</tr>
+<tr>
+<td></td>
+<td><code>celsius_used</code></td>
+<td>uses the temperatures in degrees Celsius as they stand</td>
+</tr>
+<tr>
+<td></td>
+<td><code>inverse_proportion</code></td>
+<td>takes the gas to shrink, or its pressure to fall, as it is warmed</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_of_two</code></td>
+<td>divides the amount of one gas by the amount of the other</td>
+</tr>
+<tr>
+<td></td>
+<td><code>equal_shares</code></td>
+<td>gives each gas an equal share of the pressure</td>
+</tr>
+<tr>
+<td></td>
+<td><code>kelvin_given</code></td>
+<td>gives the temperature in kelvin</td>
+</tr>
+<tr>
+<td></td>
+<td><code>temperature_ignored</code></td>
+<td>leaves the change of temperature out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>pressures_averaged</code></td>
+<td>takes the mean of the two pressures, whatever the volumes</td>
+</tr>
+<tr>
+<td></td>
+<td><code>pressures_added</code></td>
+<td>adds the two pressures</td>
+</tr>
+<tr>
+<td></td>
+<td><code>remaining_given</code></td>
+<td>gives the share of the gas that stays</td>
+</tr>
+<tr>
+<td></td>
+<td><code>atmosphere_forgotten</code></td>
+<td>leaves out the pressure of the air on the water</td>
+</tr>
+<tr>
+<td><code>heat.rhm</code></td>
+<td><code>offset_forgotten</code></td>
+<td>leaves the 32 of the Fahrenheit scale out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>offset_misplaced</code></td>
+<td>adds the 32 before multiplying, or takes it away after dividing</td>
+</tr>
+<tr>
+<td></td>
+<td><code>scale_upside_down</code></td>
+<td>multiplies by 5/9 where 9/5 is wanted, or the other way round</td>
+</tr>
+<tr>
+<td></td>
+<td><code>final_temperature_used</code></td>
+<td>uses the temperature reached where the rise in temperature is wanted</td>
+</tr>
+<tr>
+<td></td>
+<td><code>unit_not_changed</code></td>
+<td>leaves the answer in the unit of the working: joules, seconds or metres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rise_given</code></td>
+<td>gives the rise in temperature, not the temperature reached</td>
+</tr>
+<tr>
+<td></td>
+<td><code>mass_forgotten</code></td>
+<td>leaves the mass out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>grams_not_converted</code></td>
+<td>uses a mass in grams as if it were in kilograms</td>
+</tr>
+<tr>
+<td></td>
+<td><code>temperatures_averaged</code></td>
+<td>takes the mean of the two temperatures</td>
+</tr>
+<tr>
+<td></td>
+<td><code>masses_swapped</code></td>
+<td>weighs each temperature by the mass of the other body</td>
+</tr>
+<tr>
+<td></td>
+<td><code>melting_forgotten</code></td>
+<td>leaves out the heat that melts the ice</td>
+</tr>
+<tr>
+<td></td>
+<td><code>warming_forgotten</code></td>
+<td>leaves out the heat that warms the water</td>
+</tr>
+<tr>
+<td></td>
+<td><code>units_mixed</code></td>
+<td>adds a heat in joules to a heat in kilojoules</td>
+</tr>
+<tr>
+<td></td>
+<td><code>capacities_ignored</code></td>
+<td>weighs the temperatures by the masses alone, as if both bodies had the same heat capacity</td>
+</tr>
+<tr>
+<td></td>
+<td><code>meltwater_forgotten</code></td>
+<td>does not warm the melted ice</td>
+</tr>
+<tr>
+<td></td>
+<td><code>loss_given</code></td>
+<td>gives the share of the energy that is lost</td>
 </tr>
 </tbody>
 </table>
