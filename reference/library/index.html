@@ -1194,10 +1194,28 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric</td>
 </tr>
+<tr>
+<td><code>fluids.rhm</code></td>
+<td>1 a density or the mass of a liquid, the pressure under a crate or the force of a pressure, the pressure that a depth of liquid gives; 2 the pressure under the surface or the depth for a pressure, the force or the rise of the large piston of a press, the pull in a string that holds a stone under water, the share of a floating block that is under the surface, the height of a liquid that balances a column of water; 3 the force of a press from the diameters of its pistons, the density of a stone from its weight in air and in water, the greatest load of a raft</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>logarithmic_scales.rhm</code></td>
+<td>1 the decibels between two sounds or the factor between their powers, the pH of a solution, the octaves between two notes or the note so many octaves up; 2 the level of several machines, the level at another distance, the pH of a diluted solution, the hydrogen ions of two solutions, the distance between two marks of a logarithmic axis, the number halfway between two marks, the brightness of two stars; 3 the number of machines for a level, the hydrogen ions in a volume of a solution, the energy or the movement of two earthquakes, the power that a sound brings</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>radioactivity.rhm</code></td>
+<td>1 the fraction of a sample that is left, the mass that is left, a half-life from two count rates, the protons or the neutrons of a nucleus after an alpha or a beta particle; 2 the time until a part has decayed, an activity at an earlier time, the reading of a counter with a background, the alpha particles of a chain of decays; 3 the beta particles of a chain of decays, the ratio of two substances in one sample, the mass that decays between two times, a count rate at a later time</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Seventy-nine grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Eighty-two grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -4414,6 +4432,276 @@ answer.</p>
 <td></td>
 <td><code>loss_given</code></td>
 <td>gives the share of the energy that is lost</td>
+</tr>
+<tr>
+<td><code>fluids.rhm</code></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>divided_for_multiplied</code></td>
+<td>divides one quantity by the other, where they are to be multiplied</td>
+</tr>
+<tr>
+<td></td>
+<td><code>multiplied_for_divided</code></td>
+<td>multiplies the two quantities, where one is to be divided by the other</td>
+</tr>
+<tr>
+<td></td>
+<td><code>gravity_forgotten</code></td>
+<td>uses a mass in kilograms as if it were a force in newtons</td>
+</tr>
+<tr>
+<td></td>
+<td><code>pascals_kept</code></td>
+<td>leaves the pressure in pascals</td>
+</tr>
+<tr>
+<td></td>
+<td><code>atmosphere_forgotten</code></td>
+<td>leaves out the pressure of the air</td>
+</tr>
+<tr>
+<td></td>
+<td><code>units_mixed</code></td>
+<td>adds a pressure in pascals to one in kilopascals</td>
+</tr>
+<tr>
+<td></td>
+<td><code>upthrust_forgotten</code></td>
+<td>leaves out the upthrust of the water</td>
+</tr>
+<tr>
+<td></td>
+<td><code>upthrust_given</code></td>
+<td>gives the upthrust, not the pull in the string</td>
+</tr>
+<tr>
+<td></td>
+<td><code>above_given</code></td>
+<td>gives the share that is above the surface</td>
+</tr>
+<tr>
+<td></td>
+<td><code>direct_proportion</code></td>
+<td>lets the denser liquid stand higher</td>
+</tr>
+<tr>
+<td></td>
+<td><code>not_squared</code></td>
+<td>uses the ratio of the diameters, where the ratio of the areas is wanted</td>
+</tr>
+<tr>
+<td></td>
+<td><code>weights_divided</code></td>
+<td>divides the weight in air by the weight in water</td>
+</tr>
+<tr>
+<td></td>
+<td><code>loss_over_weight</code></td>
+<td>divides the loss of weight by the weight in air</td>
+</tr>
+<tr>
+<td></td>
+<td><code>own_weight_forgotten</code></td>
+<td>leaves out the weight of the raft itself</td>
+</tr>
+<tr>
+<td></td>
+<td><code>raft_mass_given</code></td>
+<td>gives the mass of the raft</td>
+</tr>
+<tr>
+<td><code>logarithmic_scales.rhm</code></td>
+<td><code>ten_forgotten</code></td>
+<td>gives the number of factors of 10, where each of them is 10 decibels</td>
+</tr>
+<tr>
+<td></td>
+<td><code>twenty_used</code></td>
+<td>counts 20 decibels for every factor of 10 in the power</td>
+</tr>
+<tr>
+<td></td>
+<td><code>exponent_given</code></td>
+<td>gives the number of factors of 10, not the number that they make</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factors_added</code></td>
+<td>adds the factor once for every step of the scale, where the factors are to be multiplied</td>
+</tr>
+<tr>
+<td></td>
+<td><code>zeros_counted</code></td>
+<td>counts the zeros after the decimal point</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_given</code></td>
+<td>gives the ratio of the two frequencies</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_halved</code></td>
+<td>halves the ratio of the two frequencies</td>
+</tr>
+<tr>
+<td></td>
+<td><code>octaves_doubled</code></td>
+<td>multiplies the frequency by twice the number of octaves</td>
+</tr>
+<tr>
+<td></td>
+<td><code>levels_added</code></td>
+<td>adds the levels of the machines</td>
+</tr>
+<tr>
+<td></td>
+<td><code>inverse_linear</code></td>
+<td>lets the power fall with the distance, not with its square</td>
+</tr>
+<tr>
+<td></td>
+<td><code>direction_reversed</code></td>
+<td>takes the sound to be louder further away</td>
+</tr>
+<tr>
+<td></td>
+<td><code>level_divided</code></td>
+<td>divides the level by the number of times the distance has grown</td>
+</tr>
+<tr>
+<td></td>
+<td><code>scale_reversed</code></td>
+<td>reads the scale the wrong way round</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ph_divided</code></td>
+<td>divides the pH by the number of times the volume has grown</td>
+</tr>
+<tr>
+<td></td>
+<td><code>linear_axis</code></td>
+<td>reads the axis as one with even steps</td>
+</tr>
+<tr>
+<td></td>
+<td><code>volume_forgotten</code></td>
+<td>leaves the volume out</td>
+</tr>
+<tr>
+<td></td>
+<td><code>moles_given</code></td>
+<td>gives the amount in moles</td>
+</tr>
+<tr>
+<td></td>
+<td><code>rules_exchanged</code></td>
+<td>uses the rule for the movement of the ground where the energy is asked, or the other way round</td>
+</tr>
+<tr>
+<td></td>
+<td><code>picowatts_kept</code></td>
+<td>leaves the power in picowatts</td>
+</tr>
+<tr>
+<td><code>radioactivity.rhm</code></td>
+<td><code>halvings_added</code></td>
+<td>multiplies or divides by twice the number of half-lives, where the amount is doubled or halved that many times</td>
+</tr>
+<tr>
+<td></td>
+<td><code>decayed_given</code></td>
+<td>gives the part that has decayed, not the part that is left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factor_as_count</code></td>
+<td>takes the factor of the fall for the number of half-lives</td>
+</tr>
+<tr>
+<td></td>
+<td><code>alpha_miscounted</code></td>
+<td>takes 4 from the protons or from the neutrons for an alpha particle, or 2 from the two together</td>
+</tr>
+<tr>
+<td></td>
+<td><code>beta_reversed</code></td>
+<td>takes a proton to turn into a neutron</td>
+</tr>
+<tr>
+<td></td>
+<td><code>nucleon_lost</code></td>
+<td>takes the nucleus to lose a nucleon with the beta particle</td>
+</tr>
+<tr>
+<td></td>
+<td><code>time_run_forward</code></td>
+<td>lets the source decay further, where an earlier time is asked</td>
+</tr>
+<tr>
+<td></td>
+<td><code>background_halved</code></td>
+<td>halves the background with the rest of the reading</td>
+</tr>
+<tr>
+<td></td>
+<td><code>background_left_out</code></td>
+<td>leaves the background out of the reading</td>
+</tr>
+<tr>
+<td></td>
+<td><code>nucleons_halved</code></td>
+<td>takes an alpha particle to carry 2 nucleons</td>
+</tr>
+<tr>
+<td></td>
+<td><code>protons_alone</code></td>
+<td>finds the alpha particles from the proton numbers alone</td>
+</tr>
+<tr>
+<td></td>
+<td><code>proton_change_given</code></td>
+<td>gives the fall of the proton number</td>
+</tr>
+<tr>
+<td></td>
+<td><code>alphas_given</code></td>
+<td>gives the number of alpha particles</td>
+</tr>
+<tr>
+<td></td>
+<td><code>half_lives_ratio</code></td>
+<td>gives the ratio of the two half-lives</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>left_given</code></td>
+<td>gives what is left at the end of the interval</td>
+</tr>
+<tr>
+<td></td>
+<td><code>interval_from_start</code></td>
+<td>takes the whole sample to be there when the interval starts</td>
+</tr>
+<tr>
+<td></td>
+<td><code>proportional_time</code></td>
+<td>lets the factor of the fall grow in proportion to the time</td>
+</tr>
+<tr>
+<td></td>
+<td><code>first_factor_again</code></td>
+<td>divides by the first factor again, whatever the time</td>
 </tr>
 </tbody>
 </table>
