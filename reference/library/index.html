@@ -1212,10 +1212,28 @@ make <code>x + 2x \cdot \sin x</code> cost at least 4.</p>
 <td>2</td>
 <td>Numeric</td>
 </tr>
+<tr>
+<td><code>refraction.rhm</code></td>
+<td>1 the speed of light in a material, a refractive index from a speed, the sine of the angle of refraction from air, the depth that a pool seems to have or the depth that it has; 2 a refractive index from two sines, the sine of a critical angle, the sine of the angle of refraction between two materials; 3 the time that light loses in an optical fibre, the depth that the bottom of a tank seems to have when a block of glass lies on it, the sine of the angle of refraction from two speeds of light</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>electromagnetism.rhm</code></td>
+<td>1 the force on a wire across a magnetic field, the voltage or the turns of a transformer, the voltage across a moving rod; 2 the current of a transformer, the voltage of a coil whose flux changes, the current that a moving rod drives, the force on a wire at an angle to a field; 3 the current of a transformer that is not wholly efficient, the power lost in a cable, the force that keeps a rod moving</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
+<tr>
+<td><code>solutions.rhm</code></td>
+<td>1 the concentration of a solution or the amount of substance in it, the amount of substance in a mass or the mass of an amount; 2 the concentration of a diluted solution, the water to add for a concentration, the mass that makes a solution, the concentration of two solutions that are mixed; 3 the concentration found by a titration, a solution diluted again and again, the concentration from the mass dissolved</td>
+<td>2</td>
+<td>Numeric</td>
+</tr>
 </tbody>
 </table>
 <h2 id="mistakes">Mistakes<a class="headerlink" href="#mistakes" title="Permanent link">&para;</a></h2>
-<p>Eighty-two grammars say what common mistakes lead to (chapter 9 of the tutorial).
+<p>Eighty-five grammars say what common mistakes lead to (chapter 9 of the tutorial).
 <code>rhema run</code> lists them under each answer, and none of these grammars asks a
 question in which a mistake changes the working and still gives the right
 answer.</p>
@@ -4702,6 +4720,166 @@ answer.</p>
 <td></td>
 <td><code>first_factor_again</code></td>
 <td>divides by the first factor again, whatever the time</td>
+</tr>
+<tr>
+<td><code>refraction.rhm</code></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>index_multiplied</code></td>
+<td>multiplies by the refractive index, where it is to be divided by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>index_divided</code></td>
+<td>divides by the refractive index, where it is to be multiplied by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>air_assumed</code></td>
+<td>takes the other material to be air</td>
+</tr>
+<tr>
+<td></td>
+<td><code>whole_time_given</code></td>
+<td>gives the whole time that the light takes in the fibre, not the time it loses</td>
+</tr>
+<tr>
+<td></td>
+<td><code>air_time_given</code></td>
+<td>gives the time that the light would take in air, not the time it loses</td>
+</tr>
+<tr>
+<td></td>
+<td><code>lower_layer_unchanged</code></td>
+<td>leaves the thickness of the block as it is</td>
+</tr>
+<tr>
+<td></td>
+<td><code>one_index</code></td>
+<td>uses the refractive index of the liquid for the block too</td>
+</tr>
+<tr>
+<td><code>electromagnetism.rhm</code></td>
+<td><code>centimetres_kept</code></td>
+<td>uses a length in centimetres as if it were in metres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>voltage_rule</code></td>
+<td>uses the rule for the voltages, where the currents go the other way round</td>
+</tr>
+<tr>
+<td></td>
+<td><code>turns_forgotten</code></td>
+<td>leaves out the number of turns of the coil</td>
+</tr>
+<tr>
+<td></td>
+<td><code>final_flux_used</code></td>
+<td>uses the final flux, not the change of the flux</td>
+</tr>
+<tr>
+<td></td>
+<td><code>emf_given</code></td>
+<td>gives the voltage across the rod, not the current</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sine_forgotten</code></td>
+<td>leaves out the sine of the angle</td>
+</tr>
+<tr>
+<td></td>
+<td><code>efficiency_forgotten</code></td>
+<td>leaves out the efficiency</td>
+</tr>
+<tr>
+<td></td>
+<td><code>efficiency_divided</code></td>
+<td>divides by the efficiency, where it is to be multiplied by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>voltage_drop_given</code></td>
+<td>gives the drop in voltage along the cable, not the power lost</td>
+</tr>
+<tr>
+<td></td>
+<td><code>line_voltage_used</code></td>
+<td>uses the voltage of the line, where the drop in voltage along the cable is wanted</td>
+</tr>
+<tr>
+<td></td>
+<td><code>resistance_forgotten</code></td>
+<td>leaves the resistance of the circuit out</td>
+</tr>
+<tr>
+<td><code>solutions.rhm</code></td>
+<td><code>cm3_kept</code></td>
+<td>uses a volume in cubic centimetres as if it were in litres</td>
+</tr>
+<tr>
+<td></td>
+<td><code>molar_mass_multiplied</code></td>
+<td>multiplies by the molar mass, where it is to be divided by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>molar_mass_divided</code></td>
+<td>divides by the molar mass, where it is to be multiplied by</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ratio_inverted</code></td>
+<td>turns the ratio over</td>
+</tr>
+<tr>
+<td></td>
+<td><code>water_as_total</code></td>
+<td>takes the water that is added to be the whole volume</td>
+</tr>
+<tr>
+<td></td>
+<td><code>total_given</code></td>
+<td>gives the whole volume of the diluted solution, not the water to add</td>
+</tr>
+<tr>
+<td></td>
+<td><code>moles_given</code></td>
+<td>gives the amount in moles, not the mass</td>
+</tr>
+<tr>
+<td></td>
+<td><code>concentrations_averaged</code></td>
+<td>takes the mean of the two concentrations</td>
+</tr>
+<tr>
+<td></td>
+<td><code>concentrations_added</code></td>
+<td>adds the two concentrations</td>
+</tr>
+<tr>
+<td></td>
+<td><code>reacting_ratio_forgotten</code></td>
+<td>takes one mole of the acid to react with one mole of the base</td>
+</tr>
+<tr>
+<td></td>
+<td><code>factors_added</code></td>
+<td>divides by the dilution factor times the number of dilutions</td>
+</tr>
+<tr>
+<td></td>
+<td><code>grams_per_litre_given</code></td>
+<td>gives the mass of the substance in a litre, not the amount in moles</td>
 </tr>
 </tbody>
 </table>
